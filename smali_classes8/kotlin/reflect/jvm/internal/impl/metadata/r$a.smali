@@ -1,0 +1,39 @@
+.class public final Lkotlin/reflect/jvm/internal/impl/metadata/r$a;
+.super Lkotlin/reflect/jvm/internal/impl/protobuf/b;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lkotlin/reflect/jvm/internal/impl/metadata/r;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/reflect/jvm/internal/impl/protobuf/b<",
+        "Lkotlin/reflect/jvm/internal/impl/metadata/r;",
+        ">;"
+    }
+.end annotation
+
+
+# virtual methods
+.method public final a(Lkotlin/reflect/jvm/internal/impl/protobuf/d;Lkotlin/reflect/jvm/internal/impl/protobuf/e;)Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lkotlin/reflect/jvm/internal/impl/protobuf/InvalidProtocolBufferException;
+        }
+    .end annotation
+
+    new-instance v0, Lkotlin/reflect/jvm/internal/impl/metadata/r;
+
+    invoke-direct {v0, p1, p2}, Lkotlin/reflect/jvm/internal/impl/metadata/r;-><init>(Lkotlin/reflect/jvm/internal/impl/protobuf/d;Lkotlin/reflect/jvm/internal/impl/protobuf/e;)V
+
+    return-object v0
+.end method

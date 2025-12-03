@@ -1,0 +1,121 @@
+.class public final Lcom/twitter/channels/details/q$b;
+.super Lcom/twitter/timeline/s;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/twitter/channels/details/q;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "b"
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/twitter/channels/details/q$b$a;
+    }
+.end annotation
+
+
+# instance fields
+.field public final d:Landroid/os/Bundle;
+    .annotation build Lorg/jetbrains/annotations/b;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Landroid/os/Bundle;)V
+    .locals 0
+    .param p1    # Landroid/os/Bundle;
+        .annotation build Lorg/jetbrains/annotations/b;
+        .end annotation
+    .end param
+
+    invoke-direct {p0, p1}, Lcom/twitter/timeline/s;-><init>(Landroid/os/Bundle;)V
+
+    iput-object p1, p0, Lcom/twitter/channels/details/q$b;->d:Landroid/os/Bundle;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final e()I
+    .locals 1
+
+    const/16 v0, 0xa
+
+    return v0
+.end method
+
+.method public final h()Ljava/lang/String;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+
+    const-string v0, "tweets"
+
+    return-object v0
+.end method
+
+.method public final i()Lcom/twitter/model/core/entity/urt/g;
+    .locals 4
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/twitter/channels/details/q$b;->d:Landroid/os/Bundle;
+
+    if-eqz v0, :cond_0
+
+    const-string v1, "bundle_list_id"
+
+    invoke-virtual {v0, v1}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    invoke-static {v0}, Lkotlin/jvm/internal/r;->d(Ljava/lang/Object;)V
+
+    new-instance v1, Lcom/twitter/model/core/entity/urt/g;
+
+    new-instance v2, Lkotlin/n;
+
+    const-string v3, "list_id"
+
+    invoke-direct {v2, v3, v0}, Lkotlin/n;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-static {v2}, Lkotlin/collections/j0;->q(Lkotlin/n;)Ljava/util/Map;
+
+    move-result-object v0
+
+    invoke-direct {v1, v0}, Lcom/twitter/model/core/entity/urt/g;-><init>(Ljava/util/Map;)V
+
+    return-object v1
+.end method
+
+.method public final j()Ljava/lang/String;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+
+    const-string v0, "spheres_detail"
+
+    return-object v0
+.end method

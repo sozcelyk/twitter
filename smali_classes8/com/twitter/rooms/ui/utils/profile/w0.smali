@@ -1,0 +1,122 @@
+.class public final Lcom/twitter/rooms/ui/utils/profile/w0;
+.super Lkotlin/jvm/internal/t;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/t;",
+        "Lkotlin/jvm/functions/l<",
+        "Lcom/twitter/rooms/ui/utils/profile/l2;",
+        "Lcom/twitter/rooms/ui/utils/profile/l2;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final f:Lcom/twitter/rooms/ui/utils/profile/w0;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/twitter/rooms/ui/utils/profile/w0;
+
+    invoke-direct {v0}, Lcom/twitter/rooms/ui/utils/profile/w0;-><init>()V
+
+    sput-object v0, Lcom/twitter/rooms/ui/utils/profile/w0;->f:Lcom/twitter/rooms/ui/utils/profile/w0;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    invoke-direct {p0, v0}, Lkotlin/jvm/internal/t;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 28
+
+    move-object/from16 v1, p1
+
+    check-cast v1, Lcom/twitter/rooms/ui/utils/profile/l2;
+
+    move-object v0, v1
+
+    const-string v2, "$this$setState"
+
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x0
+
+    const/4 v8, 0x0
+
+    const/4 v9, 0x1
+
+    const/4 v10, 0x0
+
+    const/4 v11, 0x0
+
+    const/4 v12, 0x0
+
+    const/4 v13, 0x0
+
+    const/4 v14, 0x0
+
+    const/4 v15, 0x0
+
+    const/16 v16, 0x0
+
+    const/16 v17, 0x0
+
+    const/16 v18, 0x0
+
+    const/16 v19, 0x0
+
+    const/16 v20, 0x0
+
+    const/16 v21, 0x0
+
+    const/16 v22, 0x0
+
+    const/16 v23, 0x0
+
+    const/16 v24, 0x0
+
+    const/16 v25, 0x0
+
+    const/16 v26, 0x0
+
+    const v27, 0x7fff8ff
+
+    invoke-static/range {v0 .. v27}, Lcom/twitter/rooms/ui/utils/profile/l2;->a(Lcom/twitter/rooms/ui/utils/profile/l2;Lcom/twitter/rooms/model/helpers/RoomUserItem;Lcom/twitter/model/core/entity/h1;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Lcom/twitter/rooms/model/helpers/d;ZZZZZZZZLjava/lang/String;Ljava/lang/Long;ZZZZLcom/twitter/rooms/ui/utils/profile/a;IIZZZI)Lcom/twitter/rooms/ui/utils/profile/l2;
+
+    move-result-object v0
+
+    return-object v0
+.end method

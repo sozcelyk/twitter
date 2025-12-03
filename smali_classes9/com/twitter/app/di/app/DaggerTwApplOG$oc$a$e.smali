@@ -1,0 +1,57 @@
+.class public final Lcom/twitter/app/di/app/DaggerTwApplOG$oc$a$e;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/twitter/ui/widget/n0$b;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/twitter/app/di/app/DaggerTwApplOG$oc$a;->f()Ljava/lang/Object;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lcom/twitter/app/di/app/DaggerTwApplOG$oc$a;
+
+
+# direct methods
+.method public constructor <init>(Lcom/twitter/app/di/app/DaggerTwApplOG$oc$a;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/twitter/app/di/app/DaggerTwApplOG$oc$a$e;->a:Lcom/twitter/app/di/app/DaggerTwApplOG$oc$a;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Landroid/view/View;)Lcom/twitter/ui/widget/n0;
+    .locals 2
+
+    new-instance v0, Lcom/twitter/ui/widget/n0;
+
+    iget-object v1, p0, Lcom/twitter/app/di/app/DaggerTwApplOG$oc$a$e;->a:Lcom/twitter/app/di/app/DaggerTwApplOG$oc$a;
+
+    iget-object v1, v1, Lcom/twitter/app/di/app/DaggerTwApplOG$oc$a;->d:Lcom/twitter/app/di/app/DaggerTwApplOG$oc;
+
+    iget-object v1, v1, Lcom/twitter/app/di/app/DaggerTwApplOG$oc;->U9:Ldagger/internal/e;
+
+    invoke-interface {v1}, Ljavax/inject/a;->get()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/twitter/ui/richtext/e$a;
+
+    invoke-direct {v0, p1, v1}, Lcom/twitter/ui/widget/n0;-><init>(Landroid/view/View;Lcom/twitter/ui/richtext/e$a;)V
+
+    return-object v0
+.end method

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dip" android:width="80.0dip" android:viewportWidth="80.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group>
+        <group>
+            <path android:pathData="M60-18v72H-9v-72z" />
+        </group>
+    </group>
+    <group>
+        <path android:fillColor="#ffffffff" android:pathData="M63 9H35a2 2 0 0 0-2 2v4h14v14h6l6 6v-6h4a2 2 0 0 0 2-2V11a2 2 0 0 0-2-2" />
+        <path android:pathData="M63 9H35a2 2 0 0 0-2 2v4h14v14h6l6 6v-6h4a2 2 0 0 0 2-2V11a2 2 0 0 0-2-2z" android:strokeColor="#ff111111" android:strokeWidth="1.0" android:strokeLineCap="round" android:strokeLineJoin="round" />
+        <path android:fillColor="#ffffffff" android:pathData="M33 15H17a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h4v6l6-6h18a2 2 0 0 0 2-2v-4H33z" />
+        <path android:pathData="M33 15H17a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h4v6l6-6h18a2 2 0 0 0 2-2v-4H33z" android:strokeColor="#ff111111" android:strokeWidth="1.0" android:strokeLineCap="round" android:strokeLineJoin="round" />
+        <path android:fillColor="#fffce76b" android:pathData="M10 38a2 2 0 1 1-2-2a2 2 0 0 1 2 2" />
+        <path android:pathData="M8 36a2 2 0 1 0 0 4a2 2 0 1 0 0-4z" android:strokeColor="#ff111111" android:strokeWidth="1.0" android:strokeLineJoin="round" />
+        <path android:fillColor="#fffce76b" android:pathData="M75 28a2 2 0 1 1-2-2a2 2 0 0 1 2 2" />
+        <path android:pathData="M73 26a2 2 0 1 0 0 4a2 2 0 1 0 0-4z" android:strokeColor="#ff111111" android:strokeWidth="1.0" android:strokeLineJoin="round" />
+        <path android:fillColor="#ffffffff" android:pathData="M24 7v4" />
+        <path android:pathData="M24 7v4" android:strokeColor="#ff111111" android:strokeWidth="1.0" android:strokeLineJoin="round" />
+        <path android:fillColor="#ffffffff" android:pathData="M22 9h4" />
+        <path android:pathData="M22 9h4" android:strokeColor="#ff111111" android:strokeWidth="1.0" android:strokeLineJoin="round" />
+    </group>
+</vector>

@@ -1,0 +1,138 @@
+.class public final Lcom/twitter/model/core/entity/richtext/b$b;
+.super Lcom/twitter/util/serialization/serializer/g;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/twitter/model/core/entity/richtext/b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "b"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/twitter/util/serialization/serializer/g<",
+        "Lcom/twitter/model/core/entity/richtext/b;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    invoke-direct {p0, v0}, Lcom/twitter/util/serialization/serializer/g;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final d(Lcom/twitter/util/serialization/stream/e;I)Ljava/lang/Object;
+    .locals 4
+
+    const-string v0, "input"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    sget-object v0, Lcom/twitter/model/core/entity/richtext/a;->Companion:Lcom/twitter/model/core/entity/richtext/a$b;
+
+    invoke-virtual {p1}, Lcom/twitter/util/serialization/stream/e;->m()I
+
+    move-result v1
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {}, Lcom/twitter/model/core/entity/richtext/a;->a()Lkotlin/j;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Lkotlin/j;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/util/Map;
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    invoke-interface {v0, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/twitter/model/core/entity/richtext/a;
+
+    if-nez v0, :cond_0
+
+    sget-object v0, Lcom/twitter/model/core/entity/richtext/a;->Undefined:Lcom/twitter/model/core/entity/richtext/a;
+
+    :cond_0
+    const/4 v1, 0x0
+
+    const/4 v2, 0x1
+
+    if-lt p2, v2, :cond_1
+
+    invoke-virtual {p1}, Lcom/twitter/util/serialization/stream/e;->m()I
+
+    move-result v3
+
+    goto :goto_0
+
+    :cond_1
+    move v3, v1
+
+    :goto_0
+    if-lt p2, v2, :cond_2
+
+    invoke-virtual {p1}, Lcom/twitter/util/serialization/stream/e;->m()I
+
+    move-result v1
+
+    :cond_2
+    new-instance p1, Lcom/twitter/model/core/entity/richtext/b;
+
+    invoke-direct {p1, v0, v3, v1}, Lcom/twitter/model/core/entity/richtext/b;-><init>(Lcom/twitter/model/core/entity/richtext/a;II)V
+
+    return-object p1
+.end method
+
+.method public final g(Lcom/twitter/util/serialization/stream/f;Ljava/lang/Object;)V
+    .locals 1
+
+    check-cast p2, Lcom/twitter/model/core/entity/richtext/b;
+
+    const-string v0, "output"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "entity"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object v0, p2, Lcom/twitter/model/core/entity/richtext/b;->a:Lcom/twitter/model/core/entity/richtext/a;
+
+    invoke-virtual {v0}, Lcom/twitter/model/core/entity/richtext/a;->f()I
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Lcom/twitter/util/serialization/stream/f;->m(I)Lcom/twitter/util/serialization/stream/bytebuffer/e;
+
+    iget v0, p2, Lcom/twitter/model/core/entity/richtext/b;->b:I
+
+    invoke-virtual {p1, v0}, Lcom/twitter/util/serialization/stream/f;->m(I)Lcom/twitter/util/serialization/stream/bytebuffer/e;
+
+    iget p2, p2, Lcom/twitter/model/core/entity/richtext/b;->c:I
+
+    invoke-virtual {p1, p2}, Lcom/twitter/util/serialization/stream/f;->m(I)Lcom/twitter/util/serialization/stream/bytebuffer/e;
+
+    return-void
+.end method

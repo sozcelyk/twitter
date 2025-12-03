@@ -1,0 +1,80 @@
+.class public final Lcom/x/payments/screens/pinverification/g;
+.super Lkotlin/jvm/internal/t;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/t;",
+        "Lkotlin/jvm/functions/l<",
+        "Lcom/x/payments/screens/shared/pin/PaymentPinState;",
+        "Lcom/x/payments/screens/shared/pin/PaymentPinState;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final f:Lcom/x/payments/screens/pinverification/g;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/x/payments/screens/pinverification/g;
+
+    invoke-direct {v0}, Lcom/x/payments/screens/pinverification/g;-><init>()V
+
+    sput-object v0, Lcom/x/payments/screens/pinverification/g;->f:Lcom/x/payments/screens/pinverification/g;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    invoke-direct {p0, v0}, Lkotlin/jvm/internal/t;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 8
+
+    move-object v0, p1
+
+    check-cast v0, Lcom/x/payments/screens/shared/pin/PaymentPinState;
+
+    const-string p1, "it"
+
+    invoke-static {v0, p1}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x1
+
+    const/4 v4, 0x0
+
+    sget-object v5, Lcom/x/payments/screens/shared/pin/PaymentPinError$Verification$Unspecified;->INSTANCE:Lcom/x/payments/screens/shared/pin/PaymentPinError$Verification$Unspecified;
+
+    const/16 v6, 0xb
+
+    const/4 v7, 0x0
+
+    invoke-static/range {v0 .. v7}, Lcom/x/payments/screens/shared/pin/PaymentPinState;->copy$default(Lcom/x/payments/screens/shared/pin/PaymentPinState;Ljava/lang/String;IZZLcom/x/payments/screens/shared/pin/PaymentPinError;ILjava/lang/Object;)Lcom/x/payments/screens/shared/pin/PaymentPinState;
+
+    move-result-object p1
+
+    return-object p1
+.end method

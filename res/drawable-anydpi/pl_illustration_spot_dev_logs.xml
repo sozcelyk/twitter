@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dip" android:width="80.0dip" android:viewportWidth="80.0" android:viewportHeight="48.01"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group>
+        <path android:pathData="M0 7h72v38H0z" />
+    </group>
+    <group>
+        <path android:fillColor="#ffffffff" android:pathData="M67 44H15a2 2 0 0 1-2-2V10h56v32a2 2 0 0 1-2 2" android:fillType="evenOdd" />
+        <path android:pathData="M67 44H15a2 2 0 0 1-2-2V10h56v32a2 2 0 0 1-2 2z" android:strokeColor="#ff111111" android:strokeWidth="1.0" android:strokeLineJoin="round" />
+        <path android:fillColor="#ffffffff" android:pathData="M33 17h18" />
+        <path android:pathData="M33 17h18" android:strokeColor="#ff111111" android:strokeWidth="1.0" android:strokeLineCap="round" android:strokeLineJoin="round" />
+        <path android:fillColor="#ffffffff" android:pathData="M33 27h24" />
+        <path android:pathData="M33 27h24" android:strokeColor="#ff111111" android:strokeWidth="1.0" android:strokeLineCap="round" android:strokeLineJoin="round" />
+        <path android:fillColor="#ffffffff" android:pathData="M33 37h21" />
+        <path android:pathData="M33 37h21" android:strokeColor="#ff111111" android:strokeWidth="1.0" android:strokeLineCap="round" android:strokeLineJoin="round" />
+        <path android:pathData="M23 17l2 2l3-4" android:strokeColor="#ff111111" android:strokeWidth="1.0" android:strokeLineJoin="round" />
+        <path android:pathData="M23 27l2 2l3-4" android:strokeColor="#ff111111" android:strokeWidth="1.0" android:strokeLineJoin="round" />
+        <path android:pathData="M24 35l4 4" android:strokeColor="#ff111111" android:strokeWidth="1.0" android:strokeLineJoin="round" />
+        <path android:pathData="M24 39l4-4" android:strokeColor="#ff111111" android:strokeWidth="1.0" android:strokeLineJoin="round" />
+        <path android:fillColor="#fffce76b" android:pathData="M67 4H15a2 2 0 0 0-2 2v4h56V6a2 2 0 0 0-2-2" android:fillType="evenOdd" />
+        <path android:pathData="M67 4H15a2 2 0 0 0-2 2v4h56V6a2 2 0 0 0-2-2z" android:strokeColor="#ff111111" android:strokeWidth="1.0" android:strokeMiterLimit="10.0" />
+    </group>
+</vector>

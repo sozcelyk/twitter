@@ -1,0 +1,68 @@
+.class public final synthetic Lcom/google/android/gms/internal/ads/n21;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:Lcom/google/android/gms/internal/ads/r21;
+
+.field public final synthetic b:Z
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/google/android/gms/internal/ads/r21;Z)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/n21;->a:Lcom/google/android/gms/internal/ads/r21;
+
+    iput-boolean p2, p0, Lcom/google/android/gms/internal/ads/n21;->b:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 8
+
+    iget-boolean v5, p0, Lcom/google/android/gms/internal/ads/n21;->b:Z
+
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/n21;->a:Lcom/google/android/gms/internal/ads/r21;
+
+    iget-object v1, v0, Lcom/google/android/gms/internal/ads/r21;->u:Lcom/google/android/gms/internal/ads/j41;
+
+    invoke-interface {v1}, Lcom/google/android/gms/internal/ads/j41;->e()Landroid/view/View;
+
+    move-result-object v2
+
+    iget-object v1, v0, Lcom/google/android/gms/internal/ads/r21;->u:Lcom/google/android/gms/internal/ads/j41;
+
+    invoke-interface {v1}, Lcom/google/android/gms/internal/ads/j41;->k()Ljava/util/Map;
+
+    move-result-object v3
+
+    iget-object v1, v0, Lcom/google/android/gms/internal/ads/r21;->u:Lcom/google/android/gms/internal/ads/j41;
+
+    invoke-interface {v1}, Lcom/google/android/gms/internal/ads/j41;->l()Ljava/util/Map;
+
+    move-result-object v4
+
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/ads/r21;->j()Landroid/widget/ImageView$ScaleType;
+
+    move-result-object v6
+
+    iget-object v0, v0, Lcom/google/android/gms/internal/ads/r21;->l:Lcom/google/android/gms/internal/ads/d31;
+
+    const/4 v1, 0x0
+
+    const/4 v7, 0x0
+
+    invoke-interface/range {v0 .. v7}, Lcom/google/android/gms/internal/ads/d31;->h(Landroid/view/View;Landroid/view/View;Ljava/util/Map;Ljava/util/Map;ZLandroid/widget/ImageView$ScaleType;I)V
+
+    return-void
+.end method

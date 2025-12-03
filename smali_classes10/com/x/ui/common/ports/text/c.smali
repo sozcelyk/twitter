@@ -1,0 +1,218 @@
+.class public final Lcom/x/ui/common/ports/text/c;
+.super Lkotlin/coroutines/jvm/internal/i;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/p;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/coroutines/jvm/internal/i;",
+        "Lkotlin/jvm/functions/p<",
+        "Lkotlinx/coroutines/j0;",
+        "Lkotlin/coroutines/d<",
+        "-",
+        "Lkotlin/e0;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/coroutines/jvm/internal/e;
+    c = "com.x.ui.common.ports.text.LinkableTextKt$detectLinkTap$2"
+    f = "LinkableText.kt"
+    l = {
+        0xa8
+    }
+    m = "invokeSuspend"
+.end annotation
+
+
+# instance fields
+.field public n:I
+
+.field public final synthetic o:Landroidx/compose/ui/input/pointer/j0;
+
+.field public final synthetic p:Landroidx/compose/ui/text/b;
+
+.field public final synthetic q:Landroidx/compose/ui/text/o0;
+
+.field public final synthetic r:Ljava/lang/String;
+
+.field public final synthetic s:Lkotlin/jvm/functions/l;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lkotlin/jvm/functions/l<",
+            "Landroidx/compose/ui/text/b$c<",
+            "Ljava/lang/String;",
+            ">;",
+            "Lkotlin/e0;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Landroidx/compose/ui/input/pointer/j0;Landroidx/compose/ui/text/b;Landroidx/compose/ui/text/o0;Ljava/lang/String;Lkotlin/coroutines/d;Lkotlin/jvm/functions/l;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/x/ui/common/ports/text/c;->o:Landroidx/compose/ui/input/pointer/j0;
+
+    iput-object p2, p0, Lcom/x/ui/common/ports/text/c;->p:Landroidx/compose/ui/text/b;
+
+    iput-object p3, p0, Lcom/x/ui/common/ports/text/c;->q:Landroidx/compose/ui/text/o0;
+
+    iput-object p4, p0, Lcom/x/ui/common/ports/text/c;->r:Ljava/lang/String;
+
+    iput-object p6, p0, Lcom/x/ui/common/ports/text/c;->s:Lkotlin/jvm/functions/l;
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p5}, Lkotlin/coroutines/jvm/internal/i;-><init>(ILkotlin/coroutines/d;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;Lkotlin/coroutines/d;)Lkotlin/coroutines/d;
+    .locals 7
+    .param p1    # Ljava/lang/Object;
+        .annotation build Lorg/jetbrains/annotations/b;
+        .end annotation
+    .end param
+    .param p2    # Lkotlin/coroutines/d;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Lkotlin/coroutines/d<",
+            "*>;)",
+            "Lkotlin/coroutines/d<",
+            "Lkotlin/e0;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+
+    new-instance p1, Lcom/x/ui/common/ports/text/c;
+
+    iget-object v1, p0, Lcom/x/ui/common/ports/text/c;->o:Landroidx/compose/ui/input/pointer/j0;
+
+    iget-object v2, p0, Lcom/x/ui/common/ports/text/c;->p:Landroidx/compose/ui/text/b;
+
+    iget-object v3, p0, Lcom/x/ui/common/ports/text/c;->q:Landroidx/compose/ui/text/o0;
+
+    iget-object v4, p0, Lcom/x/ui/common/ports/text/c;->r:Ljava/lang/String;
+
+    iget-object v6, p0, Lcom/x/ui/common/ports/text/c;->s:Lkotlin/jvm/functions/l;
+
+    move-object v0, p1
+
+    move-object v5, p2
+
+    invoke-direct/range {v0 .. v6}, Lcom/x/ui/common/ports/text/c;-><init>(Landroidx/compose/ui/input/pointer/j0;Landroidx/compose/ui/text/b;Landroidx/compose/ui/text/o0;Ljava/lang/String;Lkotlin/coroutines/d;Lkotlin/jvm/functions/l;)V
+
+    return-object p1
+.end method
+
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lkotlinx/coroutines/j0;
+
+    check-cast p2, Lkotlin/coroutines/d;
+
+    invoke-virtual {p0, p1, p2}, Lcom/x/ui/common/ports/text/c;->create(Ljava/lang/Object;Lkotlin/coroutines/d;)Lkotlin/coroutines/d;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/x/ui/common/ports/text/c;
+
+    sget-object p2, Lkotlin/e0;->a:Lkotlin/e0;
+
+    invoke-virtual {p1, p2}, Lcom/x/ui/common/ports/text/c;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 9
+    .param p1    # Ljava/lang/Object;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/b;
+    .end annotation
+
+    sget-object v0, Lkotlin/coroutines/intrinsics/a;->COROUTINE_SUSPENDED:Lkotlin/coroutines/intrinsics/a;
+
+    iget v1, p0, Lcom/x/ui/common/ports/text/c;->n:I
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_1
+
+    if-ne v1, v2, :cond_0
+
+    invoke-static {p1}, Lkotlin/q;->b(Ljava/lang/Object;)V
+
+    goto :goto_0
+
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_1
+    invoke-static {p1}, Lkotlin/q;->b(Ljava/lang/Object;)V
+
+    new-instance p1, Lcom/x/ui/common/ports/text/c$a;
+
+    iget-object v4, p0, Lcom/x/ui/common/ports/text/c;->p:Landroidx/compose/ui/text/b;
+
+    iget-object v5, p0, Lcom/x/ui/common/ports/text/c;->q:Landroidx/compose/ui/text/o0;
+
+    iget-object v6, p0, Lcom/x/ui/common/ports/text/c;->r:Ljava/lang/String;
+
+    iget-object v7, p0, Lcom/x/ui/common/ports/text/c;->s:Lkotlin/jvm/functions/l;
+
+    const/4 v8, 0x0
+
+    move-object v3, p1
+
+    invoke-direct/range {v3 .. v8}, Lcom/x/ui/common/ports/text/c$a;-><init>(Landroidx/compose/ui/text/b;Landroidx/compose/ui/text/o0;Ljava/lang/String;Lkotlin/jvm/functions/l;Lkotlin/coroutines/d;)V
+
+    iput v2, p0, Lcom/x/ui/common/ports/text/c;->n:I
+
+    iget-object v1, p0, Lcom/x/ui/common/ports/text/c;->o:Landroidx/compose/ui/input/pointer/j0;
+
+    invoke-static {v1, p1, p0}, Landroidx/compose/foundation/gestures/a1;->b(Landroidx/compose/ui/input/pointer/j0;Lkotlin/jvm/functions/p;Lkotlin/coroutines/d;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-ne p1, v0, :cond_2
+
+    return-object v0
+
+    :cond_2
+    :goto_0
+    sget-object p1, Lkotlin/e0;->a:Lkotlin/e0;
+
+    return-object p1
+.end method

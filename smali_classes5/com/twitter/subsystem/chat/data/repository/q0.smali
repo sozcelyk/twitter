@@ -1,0 +1,81 @@
+.class public final Lcom/twitter/subsystem/chat/data/repository/q0;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/twitter/subsystem/chat/api/n;
+
+
+# instance fields
+.field public final a:Lcom/twitter/repository/common/coroutine/e;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/twitter/repository/common/coroutine/e<",
+            "Lcom/twitter/model/dm/ConversationId;",
+            "Ljava/util/List<",
+            "Lcom/twitter/model/dm/i2;",
+            ">;>;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lcom/twitter/repository/common/coroutine/e;)V
+    .locals 1
+    .param p1    # Lcom/twitter/repository/common/coroutine/e;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/twitter/repository/common/coroutine/e<",
+            "Lcom/twitter/model/dm/ConversationId;",
+            "Ljava/util/List<",
+            "Lcom/twitter/model/dm/i2;",
+            ">;>;)V"
+        }
+    .end annotation
+
+    const-string v0, "dataSource"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/twitter/subsystem/chat/data/repository/q0;->a:Lcom/twitter/repository/common/coroutine/e;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lcom/twitter/model/dm/ConversationId;)Lcom/twitter/subsystem/chat/data/repository/p0;
+    .locals 1
+    .param p1    # Lcom/twitter/model/dm/ConversationId;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+
+    const-string v0, "conversationId"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object v0, p0, Lcom/twitter/subsystem/chat/data/repository/q0;->a:Lcom/twitter/repository/common/coroutine/e;
+
+    invoke-interface {v0, p1}, Lcom/twitter/repository/common/coroutine/e;->w(Ljava/lang/Object;)Lkotlinx/coroutines/flow/g;
+
+    move-result-object p1
+
+    new-instance v0, Lcom/twitter/subsystem/chat/data/repository/p0;
+
+    invoke-direct {v0, p1}, Lcom/twitter/subsystem/chat/data/repository/p0;-><init>(Lkotlinx/coroutines/flow/g;)V
+
+    return-object v0
+.end method

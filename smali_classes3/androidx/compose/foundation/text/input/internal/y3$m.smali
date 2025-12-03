@@ -1,0 +1,58 @@
+.class public final Landroidx/compose/foundation/text/input/internal/y3$m;
+.super Lkotlin/jvm/internal/t;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Landroidx/compose/foundation/text/input/internal/y3;-><init>(Landroidx/compose/foundation/text/input/internal/o4;Landroidx/compose/foundation/text/input/internal/l4;Landroidx/compose/foundation/text/input/internal/selection/k;Landroidx/compose/foundation/text/input/b;ZZLandroidx/compose/foundation/text/j1;Landroidx/compose/foundation/text/input/c;ZLandroidx/compose/foundation/interaction/m;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/t;",
+        "Lkotlin/jvm/functions/a<",
+        "Landroidx/compose/foundation/content/internal/c;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic f:Landroidx/compose/foundation/text/input/internal/y3;
+
+
+# direct methods
+.method public constructor <init>(Landroidx/compose/foundation/text/input/internal/y3;)V
+    .locals 0
+
+    iput-object p1, p0, Landroidx/compose/foundation/text/input/internal/y3$m;->f:Landroidx/compose/foundation/text/input/internal/y3;
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/t;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 1
+
+    iget-object v0, p0, Landroidx/compose/foundation/text/input/internal/y3$m;->f:Landroidx/compose/foundation/text/input/internal/y3;
+
+    invoke-static {v0}, Landroidx/compose/foundation/content/internal/d;->a(Landroidx/compose/ui/modifier/g;)Landroidx/compose/foundation/content/internal/c;
+
+    move-result-object v0
+
+    return-object v0
+.end method

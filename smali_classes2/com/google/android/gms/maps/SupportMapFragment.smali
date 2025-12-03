@@ -1,0 +1,362 @@
+.class public Lcom/google/android/gms/maps/SupportMapFragment;
+.super Landroidx/fragment/app/Fragment;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/google/android/gms/maps/SupportMapFragment$b;,
+        Lcom/google/android/gms/maps/SupportMapFragment$a;
+    }
+.end annotation
+
+
+# instance fields
+.field public final m:Lcom/google/android/gms/maps/SupportMapFragment$b;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Landroidx/fragment/app/Fragment;-><init>()V
+
+    new-instance v0, Lcom/google/android/gms/maps/SupportMapFragment$b;
+
+    invoke-direct {v0, p0}, Lcom/google/android/gms/maps/SupportMapFragment$b;-><init>(Landroidx/fragment/app/Fragment;)V
+
+    iput-object v0, p0, Lcom/google/android/gms/maps/SupportMapFragment;->m:Lcom/google/android/gms/maps/SupportMapFragment$b;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onActivityCreated(Landroid/os/Bundle;)V
+    .locals 1
+
+    if-eqz p1, :cond_0
+
+    const-class v0, Lcom/google/android/gms/maps/SupportMapFragment;
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Landroid/os/Bundle;->setClassLoader(Ljava/lang/ClassLoader;)V
+
+    :cond_0
+    invoke-super {p0, p1}, Landroidx/fragment/app/Fragment;->onActivityCreated(Landroid/os/Bundle;)V
+
+    return-void
+.end method
+
+.method public final onAttach(Landroid/app/Activity;)V
+    .locals 1
+
+    invoke-super {p0, p1}, Landroidx/fragment/app/Fragment;->onAttach(Landroid/app/Activity;)V
+
+    iget-object v0, p0, Lcom/google/android/gms/maps/SupportMapFragment;->m:Lcom/google/android/gms/maps/SupportMapFragment$b;
+
+    iput-object p1, v0, Lcom/google/android/gms/maps/SupportMapFragment$b;->g:Landroid/app/Activity;
+
+    invoke-virtual {v0}, Lcom/google/android/gms/maps/SupportMapFragment$b;->f()V
+
+    return-void
+.end method
+
+.method public final onCreate(Landroid/os/Bundle;)V
+    .locals 2
+
+    invoke-super {p0, p1}, Landroidx/fragment/app/Fragment;->onCreate(Landroid/os/Bundle;)V
+
+    iget-object v0, p0, Lcom/google/android/gms/maps/SupportMapFragment;->m:Lcom/google/android/gms/maps/SupportMapFragment$b;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance v1, Lcom/google/android/gms/dynamic/g;
+
+    invoke-direct {v1, v0, p1}, Lcom/google/android/gms/dynamic/g;-><init>(Lcom/google/android/gms/dynamic/a;Landroid/os/Bundle;)V
+
+    invoke-virtual {v0, p1, v1}, Lcom/google/android/gms/dynamic/a;->e(Landroid/os/Bundle;Lcom/google/android/gms/dynamic/l;)V
+
+    return-void
+.end method
+
+.method public final onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
+    .locals 1
+
+    iget-object v0, p0, Lcom/google/android/gms/maps/SupportMapFragment;->m:Lcom/google/android/gms/maps/SupportMapFragment$b;
+
+    invoke-virtual {v0, p1, p2, p3}, Lcom/google/android/gms/dynamic/a;->b(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/widget/FrameLayout;
+
+    move-result-object p1
+
+    const/4 p2, 0x1
+
+    invoke-virtual {p1, p2}, Landroid/view/View;->setClickable(Z)V
+
+    return-object p1
+.end method
+
+.method public final onDestroy()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/google/android/gms/maps/SupportMapFragment;->m:Lcom/google/android/gms/maps/SupportMapFragment$b;
+
+    iget-object v1, v0, Lcom/google/android/gms/dynamic/a;->a:Lcom/google/android/gms/dynamic/c;
+
+    if-eqz v1, :cond_0
+
+    invoke-interface {v1}, Lcom/google/android/gms/dynamic/c;->onDestroy()V
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1}, Lcom/google/android/gms/dynamic/a;->d(I)V
+
+    :goto_0
+    invoke-super {p0}, Landroidx/fragment/app/Fragment;->onDestroy()V
+
+    return-void
+.end method
+
+.method public final onDestroyView()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/google/android/gms/maps/SupportMapFragment;->m:Lcom/google/android/gms/maps/SupportMapFragment$b;
+
+    iget-object v1, v0, Lcom/google/android/gms/dynamic/a;->a:Lcom/google/android/gms/dynamic/c;
+
+    if-eqz v1, :cond_0
+
+    invoke-interface {v1}, Lcom/google/android/gms/dynamic/c;->U()V
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x2
+
+    invoke-virtual {v0, v1}, Lcom/google/android/gms/dynamic/a;->d(I)V
+
+    :goto_0
+    invoke-super {p0}, Landroidx/fragment/app/Fragment;->onDestroyView()V
+
+    return-void
+.end method
+
+.method public final onInflate(Landroid/app/Activity;Landroid/util/AttributeSet;Landroid/os/Bundle;)V
+    .locals 4
+
+    iget-object v0, p0, Lcom/google/android/gms/maps/SupportMapFragment;->m:Lcom/google/android/gms/maps/SupportMapFragment$b;
+
+    invoke-static {}, Landroid/os/StrictMode;->getThreadPolicy()Landroid/os/StrictMode$ThreadPolicy;
+
+    move-result-object v1
+
+    new-instance v2, Landroid/os/StrictMode$ThreadPolicy$Builder;
+
+    invoke-direct {v2, v1}, Landroid/os/StrictMode$ThreadPolicy$Builder;-><init>(Landroid/os/StrictMode$ThreadPolicy;)V
+
+    invoke-virtual {v2}, Landroid/os/StrictMode$ThreadPolicy$Builder;->permitAll()Landroid/os/StrictMode$ThreadPolicy$Builder;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Landroid/os/StrictMode$ThreadPolicy$Builder;->build()Landroid/os/StrictMode$ThreadPolicy;
+
+    move-result-object v2
+
+    invoke-static {v2}, Landroid/os/StrictMode;->setThreadPolicy(Landroid/os/StrictMode$ThreadPolicy;)V
+
+    :try_start_0
+    invoke-super {p0, p1, p2, p3}, Landroidx/fragment/app/Fragment;->onInflate(Landroid/app/Activity;Landroid/util/AttributeSet;Landroid/os/Bundle;)V
+
+    iput-object p1, v0, Lcom/google/android/gms/maps/SupportMapFragment$b;->g:Landroid/app/Activity;
+
+    invoke-virtual {v0}, Lcom/google/android/gms/maps/SupportMapFragment$b;->f()V
+
+    invoke-static {p1, p2}, Lcom/google/android/gms/maps/GoogleMapOptions;->d(Landroid/content/Context;Landroid/util/AttributeSet;)Lcom/google/android/gms/maps/GoogleMapOptions;
+
+    move-result-object p2
+
+    new-instance v2, Landroid/os/Bundle;
+
+    invoke-direct {v2}, Landroid/os/Bundle;-><init>()V
+
+    const-string v3, "MapOptions"
+
+    invoke-virtual {v2, v3, p2}, Landroid/os/Bundle;->putParcelable(Ljava/lang/String;Landroid/os/Parcelable;)V
+
+    new-instance p2, Lcom/google/android/gms/dynamic/f;
+
+    invoke-direct {p2, v0, p1, v2, p3}, Lcom/google/android/gms/dynamic/f;-><init>(Lcom/google/android/gms/dynamic/a;Landroid/app/Activity;Landroid/os/Bundle;Landroid/os/Bundle;)V
+
+    invoke-virtual {v0, p3, p2}, Lcom/google/android/gms/dynamic/a;->e(Landroid/os/Bundle;Lcom/google/android/gms/dynamic/l;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    invoke-static {v1}, Landroid/os/StrictMode;->setThreadPolicy(Landroid/os/StrictMode$ThreadPolicy;)V
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    invoke-static {v1}, Landroid/os/StrictMode;->setThreadPolicy(Landroid/os/StrictMode$ThreadPolicy;)V
+
+    throw p1
+.end method
+
+.method public final onLowMemory()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/google/android/gms/maps/SupportMapFragment;->m:Lcom/google/android/gms/maps/SupportMapFragment$b;
+
+    iget-object v0, v0, Lcom/google/android/gms/dynamic/a;->a:Lcom/google/android/gms/dynamic/c;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0}, Lcom/google/android/gms/dynamic/c;->onLowMemory()V
+
+    :cond_0
+    invoke-super {p0}, Landroidx/fragment/app/Fragment;->onLowMemory()V
+
+    return-void
+.end method
+
+.method public final onPause()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/google/android/gms/maps/SupportMapFragment;->m:Lcom/google/android/gms/maps/SupportMapFragment$b;
+
+    iget-object v1, v0, Lcom/google/android/gms/dynamic/a;->a:Lcom/google/android/gms/dynamic/c;
+
+    if-eqz v1, :cond_0
+
+    invoke-interface {v1}, Lcom/google/android/gms/dynamic/c;->onPause()V
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x5
+
+    invoke-virtual {v0, v1}, Lcom/google/android/gms/dynamic/a;->d(I)V
+
+    :goto_0
+    invoke-super {p0}, Landroidx/fragment/app/Fragment;->onPause()V
+
+    return-void
+.end method
+
+.method public final onResume()V
+    .locals 3
+
+    invoke-super {p0}, Landroidx/fragment/app/Fragment;->onResume()V
+
+    iget-object v0, p0, Lcom/google/android/gms/maps/SupportMapFragment;->m:Lcom/google/android/gms/maps/SupportMapFragment$b;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance v1, Lcom/google/android/gms/dynamic/k;
+
+    invoke-direct {v1, v0}, Lcom/google/android/gms/dynamic/k;-><init>(Lcom/google/android/gms/dynamic/a;)V
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v2, v1}, Lcom/google/android/gms/dynamic/a;->e(Landroid/os/Bundle;Lcom/google/android/gms/dynamic/l;)V
+
+    return-void
+.end method
+
+.method public final onSaveInstanceState(Landroid/os/Bundle;)V
+    .locals 2
+
+    if-eqz p1, :cond_0
+
+    const-class v0, Lcom/google/android/gms/maps/SupportMapFragment;
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Landroid/os/Bundle;->setClassLoader(Ljava/lang/ClassLoader;)V
+
+    :cond_0
+    invoke-super {p0, p1}, Landroidx/fragment/app/Fragment;->onSaveInstanceState(Landroid/os/Bundle;)V
+
+    iget-object v0, p0, Lcom/google/android/gms/maps/SupportMapFragment;->m:Lcom/google/android/gms/maps/SupportMapFragment$b;
+
+    iget-object v1, v0, Lcom/google/android/gms/dynamic/a;->a:Lcom/google/android/gms/dynamic/c;
+
+    if-eqz v1, :cond_1
+
+    invoke-interface {v1, p1}, Lcom/google/android/gms/dynamic/c;->O(Landroid/os/Bundle;)V
+
+    goto :goto_0
+
+    :cond_1
+    iget-object v0, v0, Lcom/google/android/gms/dynamic/a;->b:Landroid/os/Bundle;
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {p1, v0}, Landroid/os/Bundle;->putAll(Landroid/os/Bundle;)V
+
+    :cond_2
+    :goto_0
+    return-void
+.end method
+
+.method public final onStart()V
+    .locals 3
+
+    invoke-super {p0}, Landroidx/fragment/app/Fragment;->onStart()V
+
+    iget-object v0, p0, Lcom/google/android/gms/maps/SupportMapFragment;->m:Lcom/google/android/gms/maps/SupportMapFragment$b;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance v1, Lcom/google/android/gms/dynamic/j;
+
+    invoke-direct {v1, v0}, Lcom/google/android/gms/dynamic/j;-><init>(Lcom/google/android/gms/dynamic/a;)V
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v2, v1}, Lcom/google/android/gms/dynamic/a;->e(Landroid/os/Bundle;Lcom/google/android/gms/dynamic/l;)V
+
+    return-void
+.end method
+
+.method public final onStop()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/google/android/gms/maps/SupportMapFragment;->m:Lcom/google/android/gms/maps/SupportMapFragment$b;
+
+    iget-object v1, v0, Lcom/google/android/gms/dynamic/a;->a:Lcom/google/android/gms/dynamic/c;
+
+    if-eqz v1, :cond_0
+
+    invoke-interface {v1}, Lcom/google/android/gms/dynamic/c;->t()V
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x4
+
+    invoke-virtual {v0, v1}, Lcom/google/android/gms/dynamic/a;->d(I)V
+
+    :goto_0
+    invoke-super {p0}, Landroidx/fragment/app/Fragment;->onStop()V
+
+    return-void
+.end method
+
+.method public final setArguments(Landroid/os/Bundle;)V
+    .locals 0
+
+    invoke-super {p0, p1}, Landroidx/fragment/app/Fragment;->setArguments(Landroid/os/Bundle;)V
+
+    return-void
+.end method

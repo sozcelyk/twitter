@@ -1,0 +1,125 @@
+.class public final Lcom/twitter/edit/network/a;
+.super Lcom/twitter/api/legacy/request/urt/graphql/c;
+.source "SourceFile"
+
+
+# instance fields
+.field public final V3:Lcom/twitter/api/legacy/request/urt/graphql/a;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;Lcom/twitter/util/user/UserIdentifier;ILcom/twitter/api/legacy/request/urt/y;Ljava/lang/String;Lcom/twitter/model/core/entity/urt/g;Lcom/twitter/database/legacy/tdbh/t;Lcom/twitter/api/legacy/request/urt/graphql/a;)V
+    .locals 11
+    .param p1    # Landroid/content/Context;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .param p2    # Lcom/twitter/util/user/UserIdentifier;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .param p4    # Lcom/twitter/api/legacy/request/urt/y;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .param p5    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/b;
+        .end annotation
+    .end param
+    .param p6    # Lcom/twitter/model/core/entity/urt/g;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .param p7    # Lcom/twitter/database/legacy/tdbh/t;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .param p8    # Lcom/twitter/api/legacy/request/urt/graphql/a;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+
+    const-string v0, "context"
+
+    move-object v2, p1
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "cursorProvider"
+
+    move-object v7, p4
+
+    invoke-static {p4, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/16 v5, 0x40
+
+    move-object v1, p0
+
+    move-object v3, p2
+
+    move-object v4, p2
+
+    move v6, p3
+
+    move-object/from16 v8, p5
+
+    move-object/from16 v9, p6
+
+    move-object/from16 v10, p7
+
+    invoke-direct/range {v1 .. v10}, Lcom/twitter/api/legacy/request/urt/graphql/c;-><init>(Landroid/content/Context;Lcom/twitter/util/user/UserIdentifier;Lcom/twitter/util/user/UserIdentifier;IILcom/twitter/api/legacy/request/urt/y;Ljava/lang/String;Lcom/twitter/model/core/entity/urt/g;Lcom/twitter/database/legacy/tdbh/t;)V
+
+    move-object v0, p0
+
+    move-object/from16 v1, p8
+
+    iput-object v1, v0, Lcom/twitter/edit/network/a;->V3:Lcom/twitter/api/legacy/request/urt/graphql/a;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final m0()Lcom/twitter/api/legacy/request/urt/graphql/a;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/twitter/edit/network/a;->V3:Lcom/twitter/api/legacy/request/urt/graphql/a;
+
+    return-object v0
+.end method
+
+.method public final s0()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final t0()Z
+    .locals 3
+
+    const/4 v0, 0x1
+
+    iget v1, p0, Lcom/twitter/api/legacy/request/urt/b;->y2:I
+
+    if-eq v1, v0, :cond_1
+
+    const/4 v2, 0x2
+
+    if-ne v1, v2, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :cond_1
+    :goto_0
+    return v0
+.end method

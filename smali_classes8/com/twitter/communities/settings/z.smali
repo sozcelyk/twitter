@@ -1,0 +1,78 @@
+.class public final Lcom/twitter/communities/settings/z;
+.super Lkotlin/jvm/internal/t;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/t;",
+        "Lkotlin/jvm/functions/l<",
+        "Lcom/twitter/communities/settings/k0;",
+        "Lkotlin/e0;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic f:Lcom/twitter/communities/settings/CommunitySettingsViewModel;
+
+
+# direct methods
+.method public constructor <init>(Lcom/twitter/communities/settings/CommunitySettingsViewModel;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/twitter/communities/settings/z;->f:Lcom/twitter/communities/settings/CommunitySettingsViewModel;
+
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/t;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    check-cast p1, Lcom/twitter/communities/settings/k0;
+
+    const-string v0, "it"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance v0, Lcom/twitter/communities/settings/f$k;
+
+    iget-object p1, p1, Lcom/twitter/communities/settings/k0;->a:Lcom/twitter/model/communities/b;
+
+    iget-object v1, p1, Lcom/twitter/model/communities/b;->K:Lcom/twitter/model/communities/z;
+
+    if-eqz v1, :cond_0
+
+    iget-object v1, v1, Lcom/twitter/model/communities/z;->a:Ljava/lang/String;
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    iget-object p1, p1, Lcom/twitter/model/communities/b;->g:Ljava/lang/String;
+
+    invoke-direct {v0, v1, p1}, Lcom/twitter/communities/settings/f$k;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sget p1, Lcom/twitter/communities/settings/CommunitySettingsViewModel;->p:I
+
+    iget-object p1, p0, Lcom/twitter/communities/settings/z;->f:Lcom/twitter/communities/settings/CommunitySettingsViewModel;
+
+    invoke-virtual {p1, v0}, Lcom/twitter/weaver/mvi/MviViewModel;->B(Ljava/lang/Object;)V
+
+    sget-object p1, Lkotlin/e0;->a:Lkotlin/e0;
+
+    return-object p1
+.end method

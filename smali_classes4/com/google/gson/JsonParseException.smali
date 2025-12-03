@@ -1,0 +1,17 @@
+.class public Lcom/google/gson/JsonParseException;
+.super Ljava/lang/RuntimeException;
+.source "SourceFile"
+
+
+# static fields
+.field static final serialVersionUID:J = -0x38b6fb4247878edeL
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Exception;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    return-void
+.end method

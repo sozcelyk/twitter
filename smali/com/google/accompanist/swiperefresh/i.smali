@@ -1,0 +1,188 @@
+.class public final Lcom/google/accompanist/swiperefresh/i;
+.super Lkotlin/coroutines/jvm/internal/i;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/coroutines/jvm/internal/i;",
+        "Lkotlin/jvm/functions/l<",
+        "Lkotlin/coroutines/d<",
+        "-",
+        "Landroidx/compose/animation/core/h<",
+        "Ljava/lang/Float;",
+        "Landroidx/compose/animation/core/m;",
+        ">;>;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/coroutines/jvm/internal/e;
+    c = "com.google.accompanist.swiperefresh.SwipeRefreshState$animateOffsetTo$2"
+    f = "SwipeRefresh.kt"
+    l = {
+        0x68
+    }
+    m = "invokeSuspend"
+.end annotation
+
+
+# instance fields
+.field public n:I
+
+.field public final synthetic o:Lcom/google/accompanist/swiperefresh/k;
+
+.field public final synthetic p:F
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/accompanist/swiperefresh/k;FLkotlin/coroutines/d;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/google/accompanist/swiperefresh/k;",
+            "F",
+            "Lkotlin/coroutines/d<",
+            "-",
+            "Lcom/google/accompanist/swiperefresh/i;",
+            ">;)V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/google/accompanist/swiperefresh/i;->o:Lcom/google/accompanist/swiperefresh/k;
+
+    iput p2, p0, Lcom/google/accompanist/swiperefresh/i;->p:F
+
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1, p3}, Lkotlin/coroutines/jvm/internal/i;-><init>(ILkotlin/coroutines/d;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Lkotlin/coroutines/d;)Lkotlin/coroutines/d;
+    .locals 3
+    .param p1    # Lkotlin/coroutines/d;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlin/coroutines/d<",
+            "*>;)",
+            "Lkotlin/coroutines/d<",
+            "Lkotlin/e0;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+
+    new-instance v0, Lcom/google/accompanist/swiperefresh/i;
+
+    iget-object v1, p0, Lcom/google/accompanist/swiperefresh/i;->o:Lcom/google/accompanist/swiperefresh/k;
+
+    iget v2, p0, Lcom/google/accompanist/swiperefresh/i;->p:F
+
+    invoke-direct {v0, v1, v2, p1}, Lcom/google/accompanist/swiperefresh/i;-><init>(Lcom/google/accompanist/swiperefresh/k;FLkotlin/coroutines/d;)V
+
+    return-object v0
+.end method
+
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    check-cast p1, Lkotlin/coroutines/d;
+
+    invoke-virtual {p0, p1}, Lcom/google/accompanist/swiperefresh/i;->create(Lkotlin/coroutines/d;)Lkotlin/coroutines/d;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/google/accompanist/swiperefresh/i;
+
+    sget-object v0, Lkotlin/e0;->a:Lkotlin/e0;
+
+    invoke-virtual {p1, v0}, Lcom/google/accompanist/swiperefresh/i;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 9
+    .param p1    # Ljava/lang/Object;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/b;
+    .end annotation
+
+    sget-object v0, Lkotlin/coroutines/intrinsics/a;->COROUTINE_SUSPENDED:Lkotlin/coroutines/intrinsics/a;
+
+    iget v1, p0, Lcom/google/accompanist/swiperefresh/i;->n:I
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_1
+
+    if-ne v1, v2, :cond_0
+
+    invoke-static {p1}, Lkotlin/q;->b(Ljava/lang/Object;)V
+
+    goto :goto_0
+
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_1
+    invoke-static {p1}, Lkotlin/q;->b(Ljava/lang/Object;)V
+
+    iget-object p1, p0, Lcom/google/accompanist/swiperefresh/i;->o:Lcom/google/accompanist/swiperefresh/k;
+
+    iget-object v3, p1, Lcom/google/accompanist/swiperefresh/k;->a:Landroidx/compose/animation/core/a;
+
+    new-instance v4, Ljava/lang/Float;
+
+    iget p1, p0, Lcom/google/accompanist/swiperefresh/i;->p:F
+
+    invoke-direct {v4, p1}, Ljava/lang/Float;-><init>(F)V
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    const/16 v8, 0xe
+
+    iput v2, p0, Lcom/google/accompanist/swiperefresh/i;->n:I
+
+    move-object v7, p0
+
+    invoke-static/range {v3 .. v8}, Landroidx/compose/animation/core/a;->c(Landroidx/compose/animation/core/a;Ljava/lang/Object;Landroidx/compose/animation/core/j;Lkotlin/jvm/functions/l;Lkotlin/coroutines/d;I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-ne p1, v0, :cond_2
+
+    return-object v0
+
+    :cond_2
+    :goto_0
+    return-object p1
+.end method

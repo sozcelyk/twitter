@@ -1,0 +1,32 @@
+.class public final Lcom/twitter/util/di/app/PictureInPictureTrackerSubgraph$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/twitter/util/di/app/PictureInPictureTrackerSubgraph;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "a"
+.end annotation
+
+
+# static fields
+.field public static final synthetic a:Lcom/twitter/util/di/app/PictureInPictureTrackerSubgraph$a;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/twitter/util/di/app/PictureInPictureTrackerSubgraph$a;
+
+    invoke-direct {v0}, Lcom/twitter/util/di/app/PictureInPictureTrackerSubgraph$a;-><init>()V
+
+    sput-object v0, Lcom/twitter/util/di/app/PictureInPictureTrackerSubgraph$a;->a:Lcom/twitter/util/di/app/PictureInPictureTrackerSubgraph$a;
+
+    return-void
+.end method

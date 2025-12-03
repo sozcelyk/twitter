@@ -1,0 +1,294 @@
+.class public Landroidx/preference/SwitchPreference;
+.super Landroidx/preference/TwoStatePreference;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Landroidx/preference/SwitchPreference$a;
+    }
+.end annotation
+
+
+# instance fields
+.field public final M3:Landroidx/preference/SwitchPreference$a;
+
+.field public N3:Ljava/lang/CharSequence;
+
+.field public O3:Ljava/lang/CharSequence;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 24
+    invoke-direct {p0, p1, v0}, Landroidx/preference/SwitchPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .locals 2
+
+    const v0, 0x7f040944
+
+    const v1, 0x101036d
+
+    .line 23
+    invoke-static {v0, v1, p1}, Landroidx/core/content/res/k;->a(IILandroid/content/Context;)I
+
+    move-result v0
+
+    invoke-direct {p0, p1, p2, v0}, Landroidx/preference/SwitchPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 22
+    invoke-direct {p0, p1, p2, p3, v0}, Landroidx/preference/SwitchPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/preference/TwoStatePreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+
+    .line 2
+    new-instance v0, Landroidx/preference/SwitchPreference$a;
+
+    invoke-direct {v0, p0}, Landroidx/preference/SwitchPreference$a;-><init>(Landroidx/preference/SwitchPreference;)V
+
+    iput-object v0, p0, Landroidx/preference/SwitchPreference;->M3:Landroidx/preference/SwitchPreference$a;
+
+    .line 3
+    sget-object v0, Landroidx/preference/i;->l:[I
+
+    invoke-virtual {p1, p2, v0, p3, p4}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
+
+    move-result-object p1
+
+    const/4 p2, 0x7
+
+    const/4 p3, 0x0
+
+    .line 4
+    invoke-static {p1, p2, p3}, Landroidx/core/content/res/k;->i(Landroid/content/res/TypedArray;II)Ljava/lang/String;
+
+    move-result-object p2
+
+    .line 5
+    iput-object p2, p0, Landroidx/preference/TwoStatePreference;->I3:Ljava/lang/CharSequence;
+
+    .line 6
+    iget-boolean p2, p0, Landroidx/preference/TwoStatePreference;->H3:Z
+
+    if-eqz p2, :cond_0
+
+    .line 7
+    invoke-virtual {p0}, Landroidx/preference/Preference;->r()V
+
+    :cond_0
+    const/4 p2, 0x6
+
+    const/4 p4, 0x1
+
+    .line 8
+    invoke-static {p1, p2, p4}, Landroidx/core/content/res/k;->i(Landroid/content/res/TypedArray;II)Ljava/lang/String;
+
+    move-result-object p2
+
+    .line 9
+    iput-object p2, p0, Landroidx/preference/TwoStatePreference;->J3:Ljava/lang/CharSequence;
+
+    .line 10
+    iget-boolean p2, p0, Landroidx/preference/TwoStatePreference;->H3:Z
+
+    if-nez p2, :cond_1
+
+    .line 11
+    invoke-virtual {p0}, Landroidx/preference/Preference;->r()V
+
+    :cond_1
+    const/16 p2, 0x9
+
+    const/4 p4, 0x3
+
+    .line 12
+    invoke-static {p1, p2, p4}, Landroidx/core/content/res/k;->i(Landroid/content/res/TypedArray;II)Ljava/lang/String;
+
+    move-result-object p2
+
+    .line 13
+    iput-object p2, p0, Landroidx/preference/SwitchPreference;->N3:Ljava/lang/CharSequence;
+
+    .line 14
+    invoke-virtual {p0}, Landroidx/preference/Preference;->r()V
+
+    const/16 p2, 0x8
+
+    const/4 p4, 0x4
+
+    .line 15
+    invoke-static {p1, p2, p4}, Landroidx/core/content/res/k;->i(Landroid/content/res/TypedArray;II)Ljava/lang/String;
+
+    move-result-object p2
+
+    .line 16
+    iput-object p2, p0, Landroidx/preference/SwitchPreference;->O3:Ljava/lang/CharSequence;
+
+    .line 17
+    invoke-virtual {p0}, Landroidx/preference/Preference;->r()V
+
+    const/4 p2, 0x2
+
+    .line 18
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
+    move-result p2
+
+    const/4 p3, 0x5
+
+    .line 19
+    invoke-virtual {p1, p3, p2}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
+    move-result p2
+
+    .line 20
+    iput-boolean p2, p0, Landroidx/preference/TwoStatePreference;->L3:Z
+
+    .line 21
+    invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final C(Landroid/view/View;)V
+    .locals 2
+
+    invoke-super {p0, p1}, Landroidx/preference/Preference;->C(Landroid/view/View;)V
+
+    const-string v0, "accessibility"
+
+    iget-object v1, p0, Landroidx/preference/Preference;->a:Landroid/content/Context;
+
+    invoke-virtual {v1, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/view/accessibility/AccessibilityManager;
+
+    invoke-virtual {v0}, Landroid/view/accessibility/AccessibilityManager;->isEnabled()Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const v0, 0x1020040
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Landroidx/preference/SwitchPreference;->P(Landroid/view/View;)V
+
+    const v0, 0x1020010
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Landroidx/preference/TwoStatePreference;->O(Landroid/view/View;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public final P(Landroid/view/View;)V
+    .locals 3
+
+    instance-of v0, p1, Landroid/widget/Switch;
+
+    if-eqz v0, :cond_0
+
+    move-object v1, p1
+
+    check-cast v1, Landroid/widget/Switch;
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v1, v2}, Landroid/widget/CompoundButton;->setOnCheckedChangeListener(Landroid/widget/CompoundButton$OnCheckedChangeListener;)V
+
+    :cond_0
+    instance-of v1, p1, Landroid/widget/Checkable;
+
+    if-eqz v1, :cond_1
+
+    move-object v1, p1
+
+    check-cast v1, Landroid/widget/Checkable;
+
+    iget-boolean v2, p0, Landroidx/preference/TwoStatePreference;->H3:Z
+
+    invoke-interface {v1, v2}, Landroid/widget/Checkable;->setChecked(Z)V
+
+    :cond_1
+    if-eqz v0, :cond_2
+
+    check-cast p1, Landroid/widget/Switch;
+
+    iget-object v0, p0, Landroidx/preference/SwitchPreference;->N3:Ljava/lang/CharSequence;
+
+    invoke-virtual {p1, v0}, Landroid/widget/Switch;->setTextOn(Ljava/lang/CharSequence;)V
+
+    iget-object v0, p0, Landroidx/preference/SwitchPreference;->O3:Ljava/lang/CharSequence;
+
+    invoke-virtual {p1, v0}, Landroid/widget/Switch;->setTextOff(Ljava/lang/CharSequence;)V
+
+    iget-object v0, p0, Landroidx/preference/SwitchPreference;->M3:Landroidx/preference/SwitchPreference$a;
+
+    invoke-virtual {p1, v0}, Landroid/widget/CompoundButton;->setOnCheckedChangeListener(Landroid/widget/CompoundButton$OnCheckedChangeListener;)V
+
+    :cond_2
+    return-void
+.end method
+
+.method public v(Landroidx/preference/h;)V
+    .locals 1
+
+    invoke-super {p0, p1}, Landroidx/preference/Preference;->v(Landroidx/preference/h;)V
+
+    const v0, 0x1020040
+
+    invoke-virtual {p1, v0}, Landroidx/preference/h;->M(I)Landroid/view/View;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Landroidx/preference/SwitchPreference;->P(Landroid/view/View;)V
+
+    const v0, 0x1020010
+
+    invoke-virtual {p1, v0}, Landroidx/preference/h;->M(I)Landroid/view/View;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Landroidx/preference/TwoStatePreference;->O(Landroid/view/View;)V
+
+    return-void
+.end method

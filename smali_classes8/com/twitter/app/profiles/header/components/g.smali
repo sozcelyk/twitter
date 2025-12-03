@@ -1,0 +1,60 @@
+.class public final Lcom/twitter/app/profiles/header/components/g;
+.super Lkotlin/jvm/internal/t;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/t;",
+        "Lkotlin/jvm/functions/l<",
+        "Lcom/twitter/profiles/mutualfollows/c;",
+        "Lkotlin/e0;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic f:Lcom/twitter/profiles/mutualfollows/a;
+
+
+# direct methods
+.method public constructor <init>(Lcom/twitter/profiles/mutualfollows/a;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/twitter/app/profiles/header/components/g;->f:Lcom/twitter/profiles/mutualfollows/a;
+
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/t;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    check-cast p1, Lcom/twitter/profiles/mutualfollows/c;
+
+    iget-object v0, p1, Lcom/twitter/profiles/mutualfollows/c;->a:Ljava/util/List;
+
+    iget p1, p1, Lcom/twitter/profiles/mutualfollows/c;->b:I
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    iget-object v1, p0, Lcom/twitter/app/profiles/header/components/g;->f:Lcom/twitter/profiles/mutualfollows/a;
+
+    invoke-virtual {v1, p1, v0}, Lcom/twitter/profiles/mutualfollows/a;->a(Ljava/lang/Integer;Ljava/util/List;)V
+
+    sget-object p1, Lkotlin/e0;->a:Lkotlin/e0;
+
+    return-object p1
+.end method

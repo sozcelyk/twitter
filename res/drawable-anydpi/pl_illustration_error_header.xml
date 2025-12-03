@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="57.0dip" android:width="183.0dip" android:viewportWidth="183.0" android:viewportHeight="57.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#ffabffdb" android:pathData="M158 45l12 12h-12V45z" android:strokeColor="#ff111111" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    <path android:fillColor="#ffabffdb" android:pathData="M48 45H36v12h12V45z" android:strokeColor="#ff111111" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    <path android:fillColor="#ffffffff" android:pathData="M120 1H64v56h56V1z" android:strokeColor="#ff111111" android:strokeWidth="1.0" />
+    <path android:fillColor="#ffff486d" android:pathData="M84 17l20 20l-4 4l-20-21l4-3z" android:fillType="evenOdd" />
+    <path android:fillColor="#ffff486d" android:pathData="M80 37l20-20l4 3l-20 21l-4-4z" android:fillType="evenOdd" />
+    <path android:fillColor="#fffce76b" android:pathData="M150 16l-21 24l18 16l21-24l-18-16z" android:strokeColor="#ff111111" android:strokeWidth="1.0" />
+    <path android:fillColor="#ff0a85ea" android:pathData="M1 41l15-28l12 7l16 8l-15 28L1 41z" />
+    <path android:pathData="M9 26c5 4 11 6 16 1c2-2 3-5 3-7" android:strokeColor="#ffffffff" android:strokeWidth="0.5" android:strokeLineCap="round" />
+    <path android:pathData="M39 26c-3 8-9 14-16 17c-7 2-15 0-22-2" android:strokeColor="#ffffffff" android:strokeWidth="0.5" android:strokeLineCap="round" />
+    <path android:pathData="M5 33c6 5 17 8 25-2c2-3 3-5 4-8" android:strokeColor="#ffffffff" android:strokeWidth="0.5" android:strokeLineCap="round" />
+    <path android:pathData="M13 18l1 1c1 1 1 2 2 3c2 2 4 3 6 2c4-4-3-9-6-11" android:strokeColor="#ffffffff" android:strokeWidth="0.5" android:strokeLineCap="round" />
+    <path android:pathData="M39 37c-1 2-2 3-4 4c-6 4-12 7-14 11" android:strokeColor="#ffffffff" android:strokeWidth="0.5" android:strokeLineCap="round" />
+    <path android:pathData="M1 41l15-28h0l12 7l16 8l-15 28L1 41z" android:strokeColor="#ff111111" android:strokeWidth="1.0" />
+    <path android:pathData="M0 57h183" android:strokeColor="#ff111111" android:strokeWidth="1.0" />
+</vector>

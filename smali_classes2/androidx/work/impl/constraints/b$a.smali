@@ -1,0 +1,43 @@
+.class public final Landroidx/work/impl/constraints/b$a;
+.super Landroidx/work/impl/constraints/b;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/work/impl/constraints/b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "a"
+.end annotation
+
+
+# static fields
+.field public static final a:Landroidx/work/impl/constraints/b$a;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Landroidx/work/impl/constraints/b$a;
+
+    invoke-direct {v0}, Landroidx/work/impl/constraints/b$a;-><init>()V
+
+    sput-object v0, Landroidx/work/impl/constraints/b$a;->a:Landroidx/work/impl/constraints/b$a;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Landroidx/work/impl/constraints/b;-><init>()V
+
+    return-void
+.end method

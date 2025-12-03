@@ -1,0 +1,67 @@
+.class public final Lcom/twitter/periscope/di/app/d;
+.super Lkotlin/jvm/internal/t;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/t;",
+        "Lkotlin/jvm/functions/l<",
+        "Lcom/twitter/account/model/x;",
+        "Lkotlin/e0;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic f:Lcom/twitter/periscope/auth/h;
+
+
+# direct methods
+.method public constructor <init>(Lcom/twitter/periscope/auth/h;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/twitter/periscope/di/app/d;->f:Lcom/twitter/periscope/auth/h;
+
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/t;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    check-cast p1, Lcom/twitter/account/model/x;
+
+    const-string v0, "userSettings"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    sget-object v0, Lcom/twitter/periscope/auth/g;->Companion:Lcom/twitter/periscope/auth/g$b;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {p1}, Lcom/twitter/periscope/auth/g$b;->b(Lcom/twitter/account/model/x;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_0
+
+    iget-object p1, p0, Lcom/twitter/periscope/di/app/d;->f:Lcom/twitter/periscope/auth/h;
+
+    invoke-virtual {p1}, Lcom/twitter/periscope/auth/h;->b()V
+
+    :cond_0
+    sget-object p1, Lkotlin/e0;->a:Lkotlin/e0;
+
+    return-object p1
+.end method

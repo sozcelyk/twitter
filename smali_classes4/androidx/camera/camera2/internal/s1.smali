@@ -1,0 +1,86 @@
+.class public final Landroidx/camera/camera2/internal/s1;
+.super Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Landroidx/camera/core/impl/k;
+
+
+# direct methods
+.method public constructor <init>(Landroidx/camera/core/impl/k;)V
+    .locals 1
+
+    invoke-direct {p0}, Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;-><init>()V
+
+    if-eqz p1, :cond_0
+
+    iput-object p1, p0, Landroidx/camera/camera2/internal/s1;->a:Landroidx/camera/core/impl/k;
+
+    return-void
+
+    :cond_0
+    new-instance p1, Ljava/lang/NullPointerException;
+
+    const-string v0, "cameraCaptureCallback is null"
+
+    invoke-direct {p1, v0}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+
+# virtual methods
+.method public final onCaptureCompleted(Landroid/hardware/camera2/CameraCaptureSession;Landroid/hardware/camera2/CaptureRequest;Landroid/hardware/camera2/TotalCaptureResult;)V
+    .locals 1
+
+    invoke-super {p0, p1, p2, p3}, Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;->onCaptureCompleted(Landroid/hardware/camera2/CameraCaptureSession;Landroid/hardware/camera2/CaptureRequest;Landroid/hardware/camera2/TotalCaptureResult;)V
+
+    invoke-virtual {p2}, Landroid/hardware/camera2/CaptureRequest;->getTag()Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_0
+
+    instance-of p2, p1, Landroidx/camera/core/impl/w1;
+
+    const-string v0, "The tagBundle object from the CaptureResult is not a TagBundle object."
+
+    invoke-static {v0, p2}, Landroidx/compose/runtime/external/kotlinx/collections/immutable/internal/a;->d(Ljava/lang/String;Z)V
+
+    check-cast p1, Landroidx/camera/core/impl/w1;
+
+    goto :goto_0
+
+    :cond_0
+    sget-object p1, Landroidx/camera/core/impl/w1;->b:Landroidx/camera/core/impl/w1;
+
+    :goto_0
+    new-instance p2, Landroidx/camera/camera2/internal/g;
+
+    invoke-direct {p2, p1, p3}, Landroidx/camera/camera2/internal/g;-><init>(Landroidx/camera/core/impl/w1;Landroid/hardware/camera2/CaptureResult;)V
+
+    iget-object p1, p0, Landroidx/camera/camera2/internal/s1;->a:Landroidx/camera/core/impl/k;
+
+    invoke-virtual {p1, p2}, Landroidx/camera/core/impl/k;->b(Landroidx/camera/core/impl/s;)V
+
+    return-void
+.end method
+
+.method public final onCaptureFailed(Landroid/hardware/camera2/CameraCaptureSession;Landroid/hardware/camera2/CaptureRequest;Landroid/hardware/camera2/CaptureFailure;)V
+    .locals 0
+
+    invoke-super {p0, p1, p2, p3}, Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;->onCaptureFailed(Landroid/hardware/camera2/CameraCaptureSession;Landroid/hardware/camera2/CaptureRequest;Landroid/hardware/camera2/CaptureFailure;)V
+
+    new-instance p1, Landroidx/camera/core/impl/m;
+
+    sget-object p2, Landroidx/camera/core/impl/m$a;->ERROR:Landroidx/camera/core/impl/m$a;
+
+    invoke-direct {p1, p2}, Landroidx/camera/core/impl/m;-><init>(Landroidx/camera/core/impl/m$a;)V
+
+    iget-object p2, p0, Landroidx/camera/camera2/internal/s1;->a:Landroidx/camera/core/impl/k;
+
+    invoke-virtual {p2, p1}, Landroidx/camera/core/impl/k;->c(Landroidx/camera/core/impl/m;)V
+
+    return-void
+.end method

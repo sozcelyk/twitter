@@ -1,0 +1,26 @@
+.class public final Lcom/x/payments/screens/updatepin/p;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/p;
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    check-cast p1, Ljava/util/List;
+
+    check-cast p2, Ljava/util/List;
+
+    const-string v0, "newStack"
+
+    const-string v1, "oldStack"
+
+    invoke-static {p1, v0, p2, v1}, Landroidx/window/layout/e;->h(Ljava/util/List;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;)V
+
+    sget-object p1, Lkotlin/e0;->a:Lkotlin/e0;
+
+    return-object p1
+.end method

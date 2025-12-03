@@ -1,0 +1,54 @@
+.class public final Lcom/x/payments/screens/transactionlist/h;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlinx/coroutines/flow/h;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Lkotlinx/coroutines/flow/h;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lcom/x/payments/screens/transactionlist/PaymentTransactionListComponent;
+
+
+# direct methods
+.method public constructor <init>(Lcom/x/payments/screens/transactionlist/PaymentTransactionListComponent;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/x/payments/screens/transactionlist/h;->a:Lcom/x/payments/screens/transactionlist/PaymentTransactionListComponent;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final emit(Ljava/lang/Object;Lkotlin/coroutines/d;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lkotlinx/collections/immutable/d;
+
+    new-instance p2, Lcom/x/payments/screens/transactionlist/g;
+
+    invoke-direct {p2, p1}, Lcom/x/payments/screens/transactionlist/g;-><init>(Lkotlinx/collections/immutable/d;)V
+
+    iget-object p1, p0, Lcom/x/payments/screens/transactionlist/h;->a:Lcom/x/payments/screens/transactionlist/PaymentTransactionListComponent;
+
+    invoke-virtual {p1, p2}, Lcom/x/payments/screens/transactionlist/PaymentTransactionListComponent;->s(Lkotlin/jvm/functions/l;)V
+
+    sget-object p1, Lkotlin/e0;->a:Lkotlin/e0;
+
+    return-object p1
+.end method

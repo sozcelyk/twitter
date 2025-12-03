@@ -1,0 +1,65 @@
+.class public final Lcom/twitter/app/legacy/recyclerview/b;
+.super Lkotlin/jvm/internal/t;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/t;",
+        "Lkotlin/jvm/functions/a<",
+        "Landroid/graphics/drawable/ColorDrawable;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic f:Lcom/twitter/app/legacy/recyclerview/a;
+
+.field public final synthetic g:I
+
+
+# direct methods
+.method public constructor <init>(Lcom/twitter/app/legacy/recyclerview/a;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/twitter/app/legacy/recyclerview/b;->f:Lcom/twitter/app/legacy/recyclerview/a;
+
+    const p1, 0x7f0600c6
+
+    iput p1, p0, Lcom/twitter/app/legacy/recyclerview/b;->g:I
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/t;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 3
+
+    new-instance v0, Landroid/graphics/drawable/ColorDrawable;
+
+    iget-object v1, p0, Lcom/twitter/app/legacy/recyclerview/b;->f:Lcom/twitter/app/legacy/recyclerview/a;
+
+    iget-object v1, v1, Lcom/twitter/app/legacy/recyclerview/a;->c:Landroid/content/Context;
+
+    sget-object v2, Landroidx/core/content/a;->a:Ljava/lang/Object;
+
+    iget v2, p0, Lcom/twitter/app/legacy/recyclerview/b;->g:I
+
+    invoke-static {v1, v2}, Landroidx/core/content/a$b;->a(Landroid/content/Context;I)I
+
+    move-result v1
+
+    invoke-direct {v0, v1}, Landroid/graphics/drawable/ColorDrawable;-><init>(I)V
+
+    return-object v0
+.end method

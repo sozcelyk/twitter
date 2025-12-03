@@ -1,0 +1,99 @@
+.class public final Lcom/twitter/home/settings/reorder/z$a;
+.super Lkotlin/jvm/internal/t;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/twitter/home/settings/reorder/z;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/t;",
+        "Lkotlin/jvm/functions/l<",
+        "Lcom/twitter/home/settings/reorder/j0;",
+        "Lkotlin/e0;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic f:I
+
+.field public final synthetic g:I
+
+.field public final synthetic h:Lcom/twitter/home/settings/reorder/ReorderPinnedTimelinesViewModel;
+
+
+# direct methods
+.method public constructor <init>(IILcom/twitter/home/settings/reorder/ReorderPinnedTimelinesViewModel;)V
+    .locals 0
+
+    iput p1, p0, Lcom/twitter/home/settings/reorder/z$a;->f:I
+
+    iput p2, p0, Lcom/twitter/home/settings/reorder/z$a;->g:I
+
+    iput-object p3, p0, Lcom/twitter/home/settings/reorder/z$a;->h:Lcom/twitter/home/settings/reorder/ReorderPinnedTimelinesViewModel;
+
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/t;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    check-cast p1, Lcom/twitter/home/settings/reorder/j0;
+
+    const-string v0, "it"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object p1, p1, Lcom/twitter/home/settings/reorder/j0;->b:Ljava/util/List;
+
+    check-cast p1, Ljava/util/Collection;
+
+    invoke-static {p1}, Lkotlin/collections/y;->D0(Ljava/util/Collection;)Ljava/util/ArrayList;
+
+    move-result-object p1
+
+    iget v0, p0, Lcom/twitter/home/settings/reorder/z$a;->f:I
+
+    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/twitter/model/pinnedtimelines/b;
+
+    iget v1, p0, Lcom/twitter/home/settings/reorder/z$a;->g:I
+
+    invoke-virtual {p1, v1, v0}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
+
+    new-instance v0, Lcom/twitter/home/settings/reorder/y;
+
+    invoke-direct {v0, p1}, Lcom/twitter/home/settings/reorder/y;-><init>(Ljava/util/ArrayList;)V
+
+    sget-object p1, Lcom/twitter/home/settings/reorder/ReorderPinnedTimelinesViewModel;->n:[Lkotlin/reflect/l;
+
+    iget-object p1, p0, Lcom/twitter/home/settings/reorder/z$a;->h:Lcom/twitter/home/settings/reorder/ReorderPinnedTimelinesViewModel;
+
+    invoke-virtual {p1, v0}, Lcom/twitter/weaver/mvi/MviViewModel;->y(Lkotlin/jvm/functions/l;)V
+
+    sget-object p1, Lkotlin/e0;->a:Lkotlin/e0;
+
+    return-object p1
+.end method

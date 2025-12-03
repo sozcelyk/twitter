@@ -1,0 +1,325 @@
+.class public final Landroidx/media3/exoplayer/mediacodec/f;
+.super Landroid/media/MediaCodec$Callback;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Ljava/lang/Object;
+
+.field public final b:Landroid/os/HandlerThread;
+
+.field public c:Landroid/os/Handler;
+
+.field public final d:Landroidx/collection/d;
+
+.field public final e:Landroidx/collection/d;
+
+.field public final f:Ljava/util/ArrayDeque;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayDeque<",
+            "Landroid/media/MediaCodec$BufferInfo;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final g:Ljava/util/ArrayDeque;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayDeque<",
+            "Landroid/media/MediaFormat;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public h:Landroid/media/MediaFormat;
+
+.field public i:Landroid/media/MediaFormat;
+
+.field public j:Landroid/media/MediaCodec$CodecException;
+
+.field public k:Landroid/media/MediaCodec$CryptoException;
+
+.field public l:J
+
+.field public m:Z
+
+.field public n:Ljava/lang/IllegalStateException;
+
+.field public o:Landroidx/media3/exoplayer/mediacodec/i$c;
+
+
+# direct methods
+.method public constructor <init>(Landroid/os/HandlerThread;)V
+    .locals 1
+
+    invoke-direct {p0}, Landroid/media/MediaCodec$Callback;-><init>()V
+
+    new-instance v0, Ljava/lang/Object;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    iput-object v0, p0, Landroidx/media3/exoplayer/mediacodec/f;->a:Ljava/lang/Object;
+
+    iput-object p1, p0, Landroidx/media3/exoplayer/mediacodec/f;->b:Landroid/os/HandlerThread;
+
+    new-instance p1, Landroidx/collection/d;
+
+    invoke-direct {p1}, Landroidx/collection/d;-><init>()V
+
+    iput-object p1, p0, Landroidx/media3/exoplayer/mediacodec/f;->d:Landroidx/collection/d;
+
+    new-instance p1, Landroidx/collection/d;
+
+    invoke-direct {p1}, Landroidx/collection/d;-><init>()V
+
+    iput-object p1, p0, Landroidx/media3/exoplayer/mediacodec/f;->e:Landroidx/collection/d;
+
+    new-instance p1, Ljava/util/ArrayDeque;
+
+    invoke-direct {p1}, Ljava/util/ArrayDeque;-><init>()V
+
+    iput-object p1, p0, Landroidx/media3/exoplayer/mediacodec/f;->f:Ljava/util/ArrayDeque;
+
+    new-instance p1, Ljava/util/ArrayDeque;
+
+    invoke-direct {p1}, Ljava/util/ArrayDeque;-><init>()V
+
+    iput-object p1, p0, Landroidx/media3/exoplayer/mediacodec/f;->g:Ljava/util/ArrayDeque;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()V
+    .locals 3
+
+    iget-object v0, p0, Landroidx/media3/exoplayer/mediacodec/f;->g:Ljava/util/ArrayDeque;
+
+    invoke-virtual {v0}, Ljava/util/ArrayDeque;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {v0}, Ljava/util/ArrayDeque;->getLast()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/media/MediaFormat;
+
+    iput-object v1, p0, Landroidx/media3/exoplayer/mediacodec/f;->i:Landroid/media/MediaFormat;
+
+    :cond_0
+    iget-object v1, p0, Landroidx/media3/exoplayer/mediacodec/f;->d:Landroidx/collection/d;
+
+    iget v2, v1, Landroidx/collection/d;->b:I
+
+    iput v2, v1, Landroidx/collection/d;->c:I
+
+    iget-object v1, p0, Landroidx/media3/exoplayer/mediacodec/f;->e:Landroidx/collection/d;
+
+    iget v2, v1, Landroidx/collection/d;->b:I
+
+    iput v2, v1, Landroidx/collection/d;->c:I
+
+    iget-object v1, p0, Landroidx/media3/exoplayer/mediacodec/f;->f:Ljava/util/ArrayDeque;
+
+    invoke-virtual {v1}, Ljava/util/ArrayDeque;->clear()V
+
+    invoke-virtual {v0}, Ljava/util/ArrayDeque;->clear()V
+
+    return-void
+.end method
+
+.method public final onCryptoError(Landroid/media/MediaCodec;Landroid/media/MediaCodec$CryptoException;)V
+    .locals 0
+
+    iget-object p1, p0, Landroidx/media3/exoplayer/mediacodec/f;->a:Ljava/lang/Object;
+
+    monitor-enter p1
+
+    :try_start_0
+    iput-object p2, p0, Landroidx/media3/exoplayer/mediacodec/f;->k:Landroid/media/MediaCodec$CryptoException;
+
+    monitor-exit p1
+
+    return-void
+
+    :catchall_0
+    move-exception p2
+
+    monitor-exit p1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p2
+.end method
+
+.method public final onError(Landroid/media/MediaCodec;Landroid/media/MediaCodec$CodecException;)V
+    .locals 0
+
+    iget-object p1, p0, Landroidx/media3/exoplayer/mediacodec/f;->a:Ljava/lang/Object;
+
+    monitor-enter p1
+
+    :try_start_0
+    iput-object p2, p0, Landroidx/media3/exoplayer/mediacodec/f;->j:Landroid/media/MediaCodec$CodecException;
+
+    monitor-exit p1
+
+    return-void
+
+    :catchall_0
+    move-exception p2
+
+    monitor-exit p1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p2
+.end method
+
+.method public final onInputBufferAvailable(Landroid/media/MediaCodec;I)V
+    .locals 1
+
+    iget-object p1, p0, Landroidx/media3/exoplayer/mediacodec/f;->a:Ljava/lang/Object;
+
+    monitor-enter p1
+
+    :try_start_0
+    iget-object v0, p0, Landroidx/media3/exoplayer/mediacodec/f;->d:Landroidx/collection/d;
+
+    invoke-virtual {v0, p2}, Landroidx/collection/d;->a(I)V
+
+    iget-object p2, p0, Landroidx/media3/exoplayer/mediacodec/f;->o:Landroidx/media3/exoplayer/mediacodec/i$c;
+
+    if-eqz p2, :cond_0
+
+    check-cast p2, Landroidx/media3/exoplayer/mediacodec/MediaCodecRenderer$c;
+
+    iget-object p2, p2, Landroidx/media3/exoplayer/mediacodec/MediaCodecRenderer$c;->a:Landroidx/media3/exoplayer/mediacodec/MediaCodecRenderer;
+
+    iget-object p2, p2, Landroidx/media3/exoplayer/mediacodec/MediaCodecRenderer;->x2:Landroidx/media3/exoplayer/s1$a;
+
+    if-eqz p2, :cond_0
+
+    invoke-interface {p2}, Landroidx/media3/exoplayer/s1$a;->b()V
+
+    :cond_0
+    monitor-exit p1
+
+    return-void
+
+    :catchall_0
+    move-exception p2
+
+    monitor-exit p1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p2
+.end method
+
+.method public final onOutputBufferAvailable(Landroid/media/MediaCodec;ILandroid/media/MediaCodec$BufferInfo;)V
+    .locals 3
+
+    iget-object p1, p0, Landroidx/media3/exoplayer/mediacodec/f;->a:Ljava/lang/Object;
+
+    monitor-enter p1
+
+    :try_start_0
+    iget-object v0, p0, Landroidx/media3/exoplayer/mediacodec/f;->i:Landroid/media/MediaFormat;
+
+    if-eqz v0, :cond_0
+
+    iget-object v1, p0, Landroidx/media3/exoplayer/mediacodec/f;->e:Landroidx/collection/d;
+
+    const/4 v2, -0x2
+
+    invoke-virtual {v1, v2}, Landroidx/collection/d;->a(I)V
+
+    iget-object v1, p0, Landroidx/media3/exoplayer/mediacodec/f;->g:Ljava/util/ArrayDeque;
+
+    invoke-virtual {v1, v0}, Ljava/util/ArrayDeque;->add(Ljava/lang/Object;)Z
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Landroidx/media3/exoplayer/mediacodec/f;->i:Landroid/media/MediaFormat;
+
+    :cond_0
+    iget-object v0, p0, Landroidx/media3/exoplayer/mediacodec/f;->e:Landroidx/collection/d;
+
+    invoke-virtual {v0, p2}, Landroidx/collection/d;->a(I)V
+
+    iget-object p2, p0, Landroidx/media3/exoplayer/mediacodec/f;->f:Ljava/util/ArrayDeque;
+
+    invoke-virtual {p2, p3}, Ljava/util/ArrayDeque;->add(Ljava/lang/Object;)Z
+
+    iget-object p2, p0, Landroidx/media3/exoplayer/mediacodec/f;->o:Landroidx/media3/exoplayer/mediacodec/i$c;
+
+    if-eqz p2, :cond_1
+
+    check-cast p2, Landroidx/media3/exoplayer/mediacodec/MediaCodecRenderer$c;
+
+    iget-object p2, p2, Landroidx/media3/exoplayer/mediacodec/MediaCodecRenderer$c;->a:Landroidx/media3/exoplayer/mediacodec/MediaCodecRenderer;
+
+    iget-object p2, p2, Landroidx/media3/exoplayer/mediacodec/MediaCodecRenderer;->x2:Landroidx/media3/exoplayer/s1$a;
+
+    if-eqz p2, :cond_1
+
+    invoke-interface {p2}, Landroidx/media3/exoplayer/s1$a;->b()V
+
+    :cond_1
+    monitor-exit p1
+
+    return-void
+
+    :catchall_0
+    move-exception p2
+
+    monitor-exit p1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p2
+.end method
+
+.method public final onOutputFormatChanged(Landroid/media/MediaCodec;Landroid/media/MediaFormat;)V
+    .locals 2
+
+    iget-object p1, p0, Landroidx/media3/exoplayer/mediacodec/f;->a:Ljava/lang/Object;
+
+    monitor-enter p1
+
+    :try_start_0
+    iget-object v0, p0, Landroidx/media3/exoplayer/mediacodec/f;->e:Landroidx/collection/d;
+
+    const/4 v1, -0x2
+
+    invoke-virtual {v0, v1}, Landroidx/collection/d;->a(I)V
+
+    iget-object v0, p0, Landroidx/media3/exoplayer/mediacodec/f;->g:Ljava/util/ArrayDeque;
+
+    invoke-virtual {v0, p2}, Ljava/util/ArrayDeque;->add(Ljava/lang/Object;)Z
+
+    const/4 p2, 0x0
+
+    iput-object p2, p0, Landroidx/media3/exoplayer/mediacodec/f;->i:Landroid/media/MediaFormat;
+
+    monitor-exit p1
+
+    return-void
+
+    :catchall_0
+    move-exception p2
+
+    monitor-exit p1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p2
+.end method

@@ -1,0 +1,389 @@
+.class public Lkotlinx/collections/immutable/implementations/immutableMap/g;
+.super Lkotlinx/collections/immutable/implementations/immutableMap/e;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<K:",
+        "Ljava/lang/Object;",
+        "V:",
+        "Ljava/lang/Object;",
+        "T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lkotlinx/collections/immutable/implementations/immutableMap/e<",
+        "TK;TV;TT;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final d:Lkotlinx/collections/immutable/implementations/immutableMap/f;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lkotlinx/collections/immutable/implementations/immutableMap/f<",
+            "TK;TV;>;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+.field public e:Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "TK;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/b;
+    .end annotation
+.end field
+
+.field public f:Z
+
+.field public g:I
+
+
+# direct methods
+.method public constructor <init>(Lkotlinx/collections/immutable/implementations/immutableMap/f;[Lkotlinx/collections/immutable/implementations/immutableMap/u;)V
+    .locals 1
+    .param p1    # Lkotlinx/collections/immutable/implementations/immutableMap/f;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .param p2    # [Lkotlinx/collections/immutable/implementations/immutableMap/u;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlinx/collections/immutable/implementations/immutableMap/f<",
+            "TK;TV;>;[",
+            "Lkotlinx/collections/immutable/implementations/immutableMap/u<",
+            "TK;TV;TT;>;)V"
+        }
+    .end annotation
+
+    const-string v0, "builder"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object v0, p1, Lkotlinx/collections/immutable/implementations/immutableMap/f;->c:Lkotlinx/collections/immutable/implementations/immutableMap/t;
+
+    invoke-direct {p0, v0, p2}, Lkotlinx/collections/immutable/implementations/immutableMap/e;-><init>(Lkotlinx/collections/immutable/implementations/immutableMap/t;[Lkotlinx/collections/immutable/implementations/immutableMap/u;)V
+
+    iput-object p1, p0, Lkotlinx/collections/immutable/implementations/immutableMap/g;->d:Lkotlinx/collections/immutable/implementations/immutableMap/f;
+
+    iget p1, p1, Lkotlinx/collections/immutable/implementations/immutableMap/f;->e:I
+
+    iput p1, p0, Lkotlinx/collections/immutable/implementations/immutableMap/g;->g:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final c(ILkotlinx/collections/immutable/implementations/immutableMap/t;Ljava/lang/Object;I)V
+    .locals 6
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(I",
+            "Lkotlinx/collections/immutable/implementations/immutableMap/t<",
+            "**>;TK;I)V"
+        }
+    .end annotation
+
+    mul-int/lit8 v0, p4, 0x5
+
+    const/16 v1, 0x1e
+
+    iget-object v2, p0, Lkotlinx/collections/immutable/implementations/immutableMap/e;->a:[Lkotlinx/collections/immutable/implementations/immutableMap/u;
+
+    if-le v0, v1, :cond_1
+
+    aget-object p1, v2, p4
+
+    iget-object p2, p2, Lkotlinx/collections/immutable/implementations/immutableMap/t;->d:[Ljava/lang/Object;
+
+    array-length v0, p2
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iput-object p2, p1, Lkotlinx/collections/immutable/implementations/immutableMap/u;->a:[Ljava/lang/Object;
+
+    iput v0, p1, Lkotlinx/collections/immutable/implementations/immutableMap/u;->b:I
+
+    const/4 p2, 0x0
+
+    iput p2, p1, Lkotlinx/collections/immutable/implementations/immutableMap/u;->c:I
+
+    :goto_0
+    aget-object p1, v2, p4
+
+    iget-object p2, p1, Lkotlinx/collections/immutable/implementations/immutableMap/u;->a:[Ljava/lang/Object;
+
+    iget p1, p1, Lkotlinx/collections/immutable/implementations/immutableMap/u;->c:I
+
+    aget-object p1, p2, p1
+
+    invoke-static {p1, p3}, Lkotlin/jvm/internal/r;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_0
+
+    aget-object p1, v2, p4
+
+    iget p2, p1, Lkotlinx/collections/immutable/implementations/immutableMap/u;->c:I
+
+    add-int/lit8 p2, p2, 0x2
+
+    iput p2, p1, Lkotlinx/collections/immutable/implementations/immutableMap/u;->c:I
+
+    goto :goto_0
+
+    :cond_0
+    iput p4, p0, Lkotlinx/collections/immutable/implementations/immutableMap/e;->b:I
+
+    return-void
+
+    :cond_1
+    shr-int v0, p1, v0
+
+    and-int/lit8 v0, v0, 0x1f
+
+    const/4 v1, 0x1
+
+    shl-int v0, v1, v0
+
+    invoke-virtual {p2, v0}, Lkotlinx/collections/immutable/implementations/immutableMap/t;->i(I)Z
+
+    move-result v3
+
+    const-string v4, "buffer"
+
+    if-eqz v3, :cond_2
+
+    invoke-virtual {p2, v0}, Lkotlinx/collections/immutable/implementations/immutableMap/t;->f(I)I
+
+    move-result p1
+
+    aget-object p3, v2, p4
+
+    iget-object v0, p2, Lkotlinx/collections/immutable/implementations/immutableMap/t;->d:[Ljava/lang/Object;
+
+    iget p2, p2, Lkotlinx/collections/immutable/implementations/immutableMap/t;->a:I
+
+    invoke-static {p2}, Ljava/lang/Integer;->bitCount(I)I
+
+    move-result p2
+
+    mul-int/lit8 p2, p2, 0x2
+
+    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v0, v4}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object v0, p3, Lkotlinx/collections/immutable/implementations/immutableMap/u;->a:[Ljava/lang/Object;
+
+    iput p2, p3, Lkotlinx/collections/immutable/implementations/immutableMap/u;->b:I
+
+    iput p1, p3, Lkotlinx/collections/immutable/implementations/immutableMap/u;->c:I
+
+    iput p4, p0, Lkotlinx/collections/immutable/implementations/immutableMap/e;->b:I
+
+    return-void
+
+    :cond_2
+    invoke-virtual {p2, v0}, Lkotlinx/collections/immutable/implementations/immutableMap/t;->u(I)I
+
+    move-result v0
+
+    invoke-virtual {p2, v0}, Lkotlinx/collections/immutable/implementations/immutableMap/t;->t(I)Lkotlinx/collections/immutable/implementations/immutableMap/t;
+
+    move-result-object v3
+
+    aget-object v2, v2, p4
+
+    iget-object v5, p2, Lkotlinx/collections/immutable/implementations/immutableMap/t;->d:[Ljava/lang/Object;
+
+    iget p2, p2, Lkotlinx/collections/immutable/implementations/immutableMap/t;->a:I
+
+    invoke-static {p2}, Ljava/lang/Integer;->bitCount(I)I
+
+    move-result p2
+
+    mul-int/lit8 p2, p2, 0x2
+
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v5, v4}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object v5, v2, Lkotlinx/collections/immutable/implementations/immutableMap/u;->a:[Ljava/lang/Object;
+
+    iput p2, v2, Lkotlinx/collections/immutable/implementations/immutableMap/u;->b:I
+
+    iput v0, v2, Lkotlinx/collections/immutable/implementations/immutableMap/u;->c:I
+
+    add-int/2addr p4, v1
+
+    invoke-virtual {p0, p1, v3, p3, p4}, Lkotlinx/collections/immutable/implementations/immutableMap/g;->c(ILkotlinx/collections/immutable/implementations/immutableMap/t;Ljava/lang/Object;I)V
+
+    return-void
+.end method
+
+.method public final next()Ljava/lang/Object;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TT;"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lkotlinx/collections/immutable/implementations/immutableMap/g;->d:Lkotlinx/collections/immutable/implementations/immutableMap/f;
+
+    iget v0, v0, Lkotlinx/collections/immutable/implementations/immutableMap/f;->e:I
+
+    iget v1, p0, Lkotlinx/collections/immutable/implementations/immutableMap/g;->g:I
+
+    if-ne v0, v1, :cond_1
+
+    iget-boolean v0, p0, Lkotlinx/collections/immutable/implementations/immutableMap/e;->c:Z
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lkotlinx/collections/immutable/implementations/immutableMap/e;->a:[Lkotlinx/collections/immutable/implementations/immutableMap/u;
+
+    iget v1, p0, Lkotlinx/collections/immutable/implementations/immutableMap/e;->b:I
+
+    aget-object v0, v0, v1
+
+    iget-object v1, v0, Lkotlinx/collections/immutable/implementations/immutableMap/u;->a:[Ljava/lang/Object;
+
+    iget v0, v0, Lkotlinx/collections/immutable/implementations/immutableMap/u;->c:I
+
+    aget-object v0, v1, v0
+
+    iput-object v0, p0, Lkotlinx/collections/immutable/implementations/immutableMap/g;->e:Ljava/lang/Object;
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lkotlinx/collections/immutable/implementations/immutableMap/g;->f:Z
+
+    invoke-super {p0}, Lkotlinx/collections/immutable/implementations/immutableMap/e;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_0
+    new-instance v0, Ljava/util/NoSuchElementException;
+
+    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
+
+    throw v0
+
+    :cond_1
+    new-instance v0, Ljava/util/ConcurrentModificationException;
+
+    invoke-direct {v0}, Ljava/util/ConcurrentModificationException;-><init>()V
+
+    throw v0
+.end method
+
+.method public final remove()V
+    .locals 5
+
+    iget-boolean v0, p0, Lkotlinx/collections/immutable/implementations/immutableMap/g;->f:Z
+
+    if-eqz v0, :cond_3
+
+    iget-boolean v0, p0, Lkotlinx/collections/immutable/implementations/immutableMap/e;->c:Z
+
+    const/4 v1, 0x0
+
+    iget-object v2, p0, Lkotlinx/collections/immutable/implementations/immutableMap/g;->d:Lkotlinx/collections/immutable/implementations/immutableMap/f;
+
+    if-eqz v0, :cond_2
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, p0, Lkotlinx/collections/immutable/implementations/immutableMap/e;->a:[Lkotlinx/collections/immutable/implementations/immutableMap/u;
+
+    iget v3, p0, Lkotlinx/collections/immutable/implementations/immutableMap/e;->b:I
+
+    aget-object v0, v0, v3
+
+    iget-object v3, v0, Lkotlinx/collections/immutable/implementations/immutableMap/u;->a:[Ljava/lang/Object;
+
+    iget v0, v0, Lkotlinx/collections/immutable/implementations/immutableMap/u;->c:I
+
+    aget-object v0, v3, v0
+
+    iget-object v3, p0, Lkotlinx/collections/immutable/implementations/immutableMap/g;->e:Ljava/lang/Object;
+
+    invoke-static {v2}, Lkotlin/jvm/internal/s0;->c(Ljava/lang/Object;)Ljava/util/Map;
+
+    move-result-object v4
+
+    invoke-interface {v4, v3}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v3
+
+    goto :goto_0
+
+    :cond_0
+    move v3, v1
+
+    :goto_0
+    iget-object v4, v2, Lkotlinx/collections/immutable/implementations/immutableMap/f;->c:Lkotlinx/collections/immutable/implementations/immutableMap/t;
+
+    invoke-virtual {p0, v3, v4, v0, v1}, Lkotlinx/collections/immutable/implementations/immutableMap/g;->c(ILkotlinx/collections/immutable/implementations/immutableMap/t;Ljava/lang/Object;I)V
+
+    goto :goto_1
+
+    :cond_1
+    new-instance v0, Ljava/util/NoSuchElementException;
+
+    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
+
+    throw v0
+
+    :cond_2
+    iget-object v0, p0, Lkotlinx/collections/immutable/implementations/immutableMap/g;->e:Ljava/lang/Object;
+
+    invoke-static {v2}, Lkotlin/jvm/internal/s0;->c(Ljava/lang/Object;)Ljava/util/Map;
+
+    move-result-object v3
+
+    invoke-interface {v3, v0}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    :goto_1
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lkotlinx/collections/immutable/implementations/immutableMap/g;->e:Ljava/lang/Object;
+
+    iput-boolean v1, p0, Lkotlinx/collections/immutable/implementations/immutableMap/g;->f:Z
+
+    iget v0, v2, Lkotlinx/collections/immutable/implementations/immutableMap/f;->e:I
+
+    iput v0, p0, Lkotlinx/collections/immutable/implementations/immutableMap/g;->g:I
+
+    return-void
+
+    :cond_3
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    invoke-direct {v0}, Ljava/lang/IllegalStateException;-><init>()V
+
+    throw v0
+.end method

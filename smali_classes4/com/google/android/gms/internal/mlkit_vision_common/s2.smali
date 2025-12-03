@@ -1,0 +1,59 @@
+.class public final Lcom/google/android/gms/internal/mlkit_vision_common/s2;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/firebase/encoders/c;
+
+
+# static fields
+.field public static final a:Lcom/google/android/gms/internal/mlkit_vision_common/s2;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_common/s2;
+
+    invoke-direct {v0}, Lcom/google/android/gms/internal/mlkit_vision_common/s2;-><init>()V
+
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_common/s2;->a:Lcom/google/android/gms/internal/mlkit_vision_common/s2;
+
+    sget-object v0, Lcom/google/android/gms/internal/mlkit_vision_common/e;->zza:Lcom/google/android/gms/internal/mlkit_vision_common/e;
+
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_common/b;
+
+    const/4 v2, 0x1
+
+    invoke-direct {v1, v2, v0}, Lcom/google/android/gms/internal/mlkit_vision_common/b;-><init>(ILcom/google/android/gms/internal/mlkit_vision_common/e;)V
+
+    const-class v0, Lcom/google/android/gms/internal/mlkit_vision_common/f;
+
+    invoke-static {v0, v1}, Landroidx/compose/animation/r1;->g(Ljava/lang/Class;Lcom/google/android/gms/internal/mlkit_vision_common/b;)Ljava/util/HashMap;
+
+    move-result-object v0
+
+    invoke-static {v0}, Landroidx/media3/exoplayer/hls/m;->m(Ljava/util/HashMap;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    check-cast p1, Lcom/google/android/gms/internal/mlkit_vision_common/z6;
+
+    check-cast p2, Lcom/google/firebase/encoders/d;
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method

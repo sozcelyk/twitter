@@ -1,0 +1,3 @@
+.class public Lkotlin/text/r;
+.super Lkotlin/text/q;
+.source "SourceFile"

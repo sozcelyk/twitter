@@ -1,0 +1,34 @@
+.class public final Lcom/twitter/chat/settings/editgroupinfo/ConfirmDiscardEditGroupInfoChangesDialogFragment;
+.super Lcom/twitter/app/common/inject/InjectedDialogFragment;
+.source "SourceFile"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u000c\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\u0008\u0007\u0018\u00002\u00020\u0001B\u0005\u00a2\u0006\u0002\u0010\u0002\u00a8\u0006\u0003"
+    }
+    d2 = {
+        "Lcom/twitter/chat/settings/editgroupinfo/ConfirmDiscardEditGroupInfoChangesDialogFragment;",
+        "Lcom/twitter/app/common/inject/InjectedDialogFragment;",
+        "()V",
+        "subsystem.tfa.chat.settings_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/twitter/app/common/inject/InjectedDialogFragment;-><init>()V
+
+    return-void
+.end method

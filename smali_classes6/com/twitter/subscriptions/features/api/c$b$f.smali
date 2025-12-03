@@ -1,0 +1,38 @@
+.class public final Lcom/twitter/subscriptions/features/api/c$b$f;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/twitter/subscriptions/features/api/c$b;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/twitter/subscriptions/features/api/c$b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "f"
+.end annotation
+
+
+# static fields
+.field public static final a:Lcom/twitter/subscriptions/features/api/c$b$f;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/twitter/subscriptions/features/api/c$b$f;
+
+    invoke-direct {v0}, Lcom/twitter/subscriptions/features/api/c$b$f;-><init>()V
+
+    sput-object v0, Lcom/twitter/subscriptions/features/api/c$b$f;->a:Lcom/twitter/subscriptions/features/api/c$b$f;
+
+    return-void
+.end method

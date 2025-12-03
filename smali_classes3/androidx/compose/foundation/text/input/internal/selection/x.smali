@@ -1,0 +1,175 @@
+.class public final Landroidx/compose/foundation/text/input/internal/selection/x;
+.super Lkotlin/coroutines/jvm/internal/i;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/q;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/coroutines/jvm/internal/i;",
+        "Lkotlin/jvm/functions/q<",
+        "Landroidx/compose/foundation/gestures/e1;",
+        "Landroidx/compose/ui/geometry/f;",
+        "Lkotlin/coroutines/d<",
+        "-",
+        "Lkotlin/e0;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/coroutines/jvm/internal/e;
+    c = "androidx.compose.foundation.text.input.internal.selection.TextFieldSelectionState$detectTextFieldTapGestures$2"
+    f = "TextFieldSelectionState.kt"
+    l = {
+        0x1eb
+    }
+    m = "invokeSuspend"
+.end annotation
+
+
+# instance fields
+.field public n:I
+
+.field public synthetic o:Landroidx/compose/foundation/gestures/e1;
+
+.field public synthetic p:J
+
+.field public final synthetic q:Landroidx/compose/foundation/interaction/m;
+
+.field public final synthetic r:Landroidx/compose/foundation/text/input/internal/selection/k;
+
+
+# direct methods
+.method public constructor <init>(Landroidx/compose/foundation/interaction/m;Landroidx/compose/foundation/text/input/internal/selection/k;Lkotlin/coroutines/d;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroidx/compose/foundation/interaction/m;",
+            "Landroidx/compose/foundation/text/input/internal/selection/k;",
+            "Lkotlin/coroutines/d<",
+            "-",
+            "Landroidx/compose/foundation/text/input/internal/selection/x;",
+            ">;)V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Landroidx/compose/foundation/text/input/internal/selection/x;->q:Landroidx/compose/foundation/interaction/m;
+
+    iput-object p2, p0, Landroidx/compose/foundation/text/input/internal/selection/x;->r:Landroidx/compose/foundation/text/input/internal/selection/k;
+
+    const/4 p1, 0x3
+
+    invoke-direct {p0, p1, p3}, Lkotlin/coroutines/jvm/internal/i;-><init>(ILkotlin/coroutines/d;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 4
+
+    check-cast p1, Landroidx/compose/foundation/gestures/e1;
+
+    check-cast p2, Landroidx/compose/ui/geometry/f;
+
+    iget-wide v0, p2, Landroidx/compose/ui/geometry/f;->a:J
+
+    check-cast p3, Lkotlin/coroutines/d;
+
+    new-instance p2, Landroidx/compose/foundation/text/input/internal/selection/x;
+
+    iget-object v2, p0, Landroidx/compose/foundation/text/input/internal/selection/x;->q:Landroidx/compose/foundation/interaction/m;
+
+    iget-object v3, p0, Landroidx/compose/foundation/text/input/internal/selection/x;->r:Landroidx/compose/foundation/text/input/internal/selection/k;
+
+    invoke-direct {p2, v2, v3, p3}, Landroidx/compose/foundation/text/input/internal/selection/x;-><init>(Landroidx/compose/foundation/interaction/m;Landroidx/compose/foundation/text/input/internal/selection/k;Lkotlin/coroutines/d;)V
+
+    iput-object p1, p2, Landroidx/compose/foundation/text/input/internal/selection/x;->o:Landroidx/compose/foundation/gestures/e1;
+
+    iput-wide v0, p2, Landroidx/compose/foundation/text/input/internal/selection/x;->p:J
+
+    sget-object p1, Lkotlin/e0;->a:Lkotlin/e0;
+
+    invoke-virtual {p2, p1}, Landroidx/compose/foundation/text/input/internal/selection/x;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 10
+    .param p1    # Ljava/lang/Object;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/b;
+    .end annotation
+
+    sget-object v0, Lkotlin/coroutines/intrinsics/a;->COROUTINE_SUSPENDED:Lkotlin/coroutines/intrinsics/a;
+
+    iget v1, p0, Landroidx/compose/foundation/text/input/internal/selection/x;->n:I
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_1
+
+    if-ne v1, v2, :cond_0
+
+    invoke-static {p1}, Lkotlin/q;->b(Ljava/lang/Object;)V
+
+    goto :goto_0
+
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_1
+    invoke-static {p1}, Lkotlin/q;->b(Ljava/lang/Object;)V
+
+    iget-object v4, p0, Landroidx/compose/foundation/text/input/internal/selection/x;->o:Landroidx/compose/foundation/gestures/e1;
+
+    iget-wide v6, p0, Landroidx/compose/foundation/text/input/internal/selection/x;->p:J
+
+    iget-object v8, p0, Landroidx/compose/foundation/text/input/internal/selection/x;->q:Landroidx/compose/foundation/interaction/m;
+
+    if-eqz v8, :cond_2
+
+    iget-object v5, p0, Landroidx/compose/foundation/text/input/internal/selection/x;->r:Landroidx/compose/foundation/text/input/internal/selection/k;
+
+    new-instance p1, Landroidx/compose/foundation/text/input/internal/selection/x$a;
+
+    const/4 v9, 0x0
+
+    move-object v3, p1
+
+    invoke-direct/range {v3 .. v9}, Landroidx/compose/foundation/text/input/internal/selection/x$a;-><init>(Landroidx/compose/foundation/gestures/e1;Landroidx/compose/foundation/text/input/internal/selection/k;JLandroidx/compose/foundation/interaction/m;Lkotlin/coroutines/d;)V
+
+    iput v2, p0, Landroidx/compose/foundation/text/input/internal/selection/x;->n:I
+
+    invoke-static {p1, p0}, Lkotlinx/coroutines/k0;->c(Lkotlin/jvm/functions/p;Lkotlin/coroutines/d;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-ne p1, v0, :cond_2
+
+    return-object v0
+
+    :cond_2
+    :goto_0
+    sget-object p1, Lkotlin/e0;->a:Lkotlin/e0;
+
+    return-object p1
+.end method

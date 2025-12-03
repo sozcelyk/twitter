@@ -1,0 +1,67 @@
+.class public final Lcom/twitter/fleets/api/json/stickers/a;
+.super Lcom/twitter/model/json/core/j;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/twitter/model/json/core/j<",
+        "Lcom/twitter/model/fleets/model/stickers/a;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final b:Lcom/twitter/model/json/core/d;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/twitter/model/json/core/d<",
+            "Lcom/twitter/model/fleets/model/stickers/a;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 4
+
+    new-instance v0, Lcom/twitter/model/json/core/d$a;
+
+    invoke-direct {v0}, Lcom/twitter/model/json/core/d$a;-><init>()V
+
+    new-instance v1, Lcom/twitter/api/model/json/edit/e;
+
+    const/4 v2, 0x2
+
+    invoke-direct {v1, v2}, Lcom/twitter/api/model/json/edit/e;-><init>(I)V
+
+    const-string v2, "image"
+
+    const-string v3, "ImageStickerCore"
+
+    invoke-virtual {v0, v2, v3, v1}, Lcom/twitter/model/json/core/d$a;->q(Ljava/lang/String;Ljava/lang/String;Lcom/twitter/util/functional/f;)V
+
+    invoke-virtual {v0}, Lcom/twitter/util/object/o;->j()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/twitter/model/json/core/d;
+
+    sput-object v0, Lcom/twitter/fleets/api/json/stickers/a;->b:Lcom/twitter/model/json/core/d;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    sget-object v0, Lcom/twitter/fleets/api/json/stickers/a;->b:Lcom/twitter/model/json/core/d;
+
+    invoke-direct {p0, v0}, Lcom/twitter/model/json/core/j;-><init>(Lcom/twitter/model/json/core/d;)V
+
+    return-void
+.end method

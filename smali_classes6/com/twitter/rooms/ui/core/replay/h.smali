@@ -1,0 +1,55 @@
+.class public final synthetic Lcom/twitter/rooms/ui/core/replay/h;
+.super Lkotlin/jvm/internal/e0;
+.source "SourceFile"
+
+
+# static fields
+.field public static final b:Lcom/twitter/rooms/ui/core/replay/h;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/twitter/rooms/ui/core/replay/h;
+
+    invoke-direct {v0}, Lcom/twitter/rooms/ui/core/replay/h;-><init>()V
+
+    sput-object v0, Lcom/twitter/rooms/ui/core/replay/h;->b:Lcom/twitter/rooms/ui/core/replay/h;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 4
+
+    const-string v0, "getHostAvatarURL()Ljava/lang/String;"
+
+    const/4 v1, 0x0
+
+    const-class v2, Lcom/twitter/rooms/ui/core/replay/o2;
+
+    const-string v3, "hostAvatarURL"
+
+    invoke-direct {p0, v1, v2, v3, v0}, Lkotlin/jvm/internal/e0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final get(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+    .param p1    # Ljava/lang/Object;
+        .annotation build Lorg/jetbrains/annotations/b;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/b;
+    .end annotation
+
+    check-cast p1, Lcom/twitter/rooms/ui/core/replay/o2;
+
+    iget-object p1, p1, Lcom/twitter/rooms/ui/core/replay/o2;->i:Ljava/lang/String;
+
+    return-object p1
+.end method

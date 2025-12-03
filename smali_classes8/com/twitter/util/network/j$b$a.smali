@@ -1,0 +1,36 @@
+.class public final Lcom/twitter/util/network/j$b$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/twitter/util/network/j$b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "a"
+.end annotation
+
+
+# static fields
+.field public static final synthetic a:Lcom/twitter/util/network/j$b$a;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/twitter/util/network/j$b$a;
+
+    invoke-direct {v0}, Lcom/twitter/util/network/j$b$a;-><init>()V
+
+    sput-object v0, Lcom/twitter/util/network/j$b$a;->a:Lcom/twitter/util/network/j$b$a;
+
+    new-instance v0, Lcom/twitter/util/network/j$b$a$a;
+
+    invoke-direct {v0}, Lcom/twitter/util/network/j$b$a$a;-><init>()V
+
+    return-void
+.end method

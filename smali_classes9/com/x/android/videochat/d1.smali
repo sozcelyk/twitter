@@ -1,0 +1,59 @@
+.class public final Lcom/x/android/videochat/d1;
+.super Lkotlin/jvm/internal/t;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/t;",
+        "Lkotlin/jvm/functions/a<",
+        "Ljava/lang/String;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic f:Lcom/x/android/videochat/a1;
+
+
+# direct methods
+.method public constructor <init>(Lcom/x/android/videochat/a1;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/x/android/videochat/d1;->f:Lcom/x/android/videochat/a1;
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/t;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 3
+
+    iget-object v0, p0, Lcom/x/android/videochat/d1;->f:Lcom/x/android/videochat/a1;
+
+    iget-boolean v0, v0, Lcom/x/android/videochat/a1;->m:Z
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "dispose disposed="
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

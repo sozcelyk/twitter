@@ -1,0 +1,88 @@
+.class public final Lcom/twitter/model/json/unifiedcard/JsonGrokShare$ConversationItem;
+.super Lcom/twitter/model/json/common/c;
+.source "SourceFile"
+
+
+# annotations
+.annotation build Lcom/bluelinelabs/logansquare/annotation/JsonObject;
+.end annotation
+
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/twitter/model/json/unifiedcard/JsonGrokShare;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "ConversationItem"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u000c\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0008\u0007\u0018\u00002\u00020\u0001B\u0007\u00a2\u0006\u0004\u0008\u0002\u0010\u0003\u00a8\u0006\u0004"
+    }
+    d2 = {
+        "Lcom/twitter/model/json/unifiedcard/JsonGrokShare$ConversationItem;",
+        "Lcom/twitter/model/json/common/c;",
+        "<init>",
+        "()V",
+        "subsystem.tfa.legacy.model.json.api-legacy_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+.end annotation
+
+
+# instance fields
+.field public a:Ljava/lang/String;
+    .annotation build Lcom/bluelinelabs/logansquare/annotation/JsonField;
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/b;
+    .end annotation
+.end field
+
+.field public b:Ljava/lang/String;
+    .annotation build Lcom/bluelinelabs/logansquare/annotation/JsonField;
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/b;
+    .end annotation
+.end field
+
+.field public c:Ljava/lang/String;
+    .annotation build Lcom/bluelinelabs/logansquare/annotation/JsonField;
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/b;
+    .end annotation
+.end field
+
+.field public d:Ljava/util/List;
+    .annotation build Lcom/bluelinelabs/logansquare/annotation/JsonField;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/b;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/twitter/model/json/common/c;-><init>()V
+
+    return-void
+.end method

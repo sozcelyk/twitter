@@ -1,0 +1,25 @@
+.class public interface abstract Lcoil/size/i;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# virtual methods
+.method public abstract b(Lkotlin/coroutines/d;)Ljava/lang/Object;
+    .param p1    # Lkotlin/coroutines/d;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlin/coroutines/d<",
+            "-",
+            "Lcoil/size/h;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/b;
+    .end annotation
+.end method

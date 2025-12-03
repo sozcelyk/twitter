@@ -1,0 +1,36 @@
+.class public final Landroidx/compose/ui/text/font/h0$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/compose/ui/text/font/h0;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "a"
+.end annotation
+
+
+# static fields
+.field public static final synthetic a:Landroidx/compose/ui/text/font/h0$a;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Landroidx/compose/ui/text/font/h0$a;
+
+    invoke-direct {v0}, Landroidx/compose/ui/text/font/h0$a;-><init>()V
+
+    sput-object v0, Landroidx/compose/ui/text/font/h0$a;->a:Landroidx/compose/ui/text/font/h0$a;
+
+    new-instance v0, Landroidx/compose/ui/text/font/h0$a$a;
+
+    invoke-direct {v0}, Landroidx/compose/ui/text/font/h0$a$a;-><init>()V
+
+    return-void
+.end method

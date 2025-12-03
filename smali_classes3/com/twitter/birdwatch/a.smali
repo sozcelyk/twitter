@@ -1,0 +1,33 @@
+.class public final Lcom/twitter/birdwatch/a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Lcom/twitter/app/common/y;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/twitter/app/common/y<",
+            "*>;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lcom/twitter/app/common/y;)V
+    .locals 0
+    .param p1    # Lcom/twitter/app/common/y;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/twitter/birdwatch/a;->a:Lcom/twitter/app/common/y;
+
+    return-void
+.end method

@@ -1,0 +1,211 @@
+.class public final Landroidx/compose/ui/semantics/ClearAndSetSemanticsElement;
+.super Landroidx/compose/ui/node/y0;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/compose/ui/semantics/n;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Landroidx/compose/ui/node/y0<",
+        "Landroidx/compose/ui/semantics/d;",
+        ">;",
+        "Landroidx/compose/ui/semantics/n;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\u0008\u0080\u0008\u0018\u00002\u0008\u0012\u0004\u0012\u00020\u00020\u00012\u00020\u0003\u00a8\u0006\u0004"
+    }
+    d2 = {
+        "Landroidx/compose/ui/semantics/ClearAndSetSemanticsElement;",
+        "Landroidx/compose/ui/node/y0;",
+        "Landroidx/compose/ui/semantics/d;",
+        "Landroidx/compose/ui/semantics/n;",
+        "ui_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+.end annotation
+
+
+# instance fields
+.field public final a:Lkotlin/jvm/functions/l;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lkotlin/jvm/functions/l<",
+            "Landroidx/compose/ui/semantics/c0;",
+            "Lkotlin/e0;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lkotlin/jvm/functions/l;)V
+    .locals 0
+    .param p1    # Lkotlin/jvm/functions/l;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlin/jvm/functions/l<",
+            "-",
+            "Landroidx/compose/ui/semantics/c0;",
+            "Lkotlin/e0;",
+            ">;)V"
+        }
+    .end annotation
+
+    invoke-direct {p0}, Landroidx/compose/ui/node/y0;-><init>()V
+
+    iput-object p1, p0, Landroidx/compose/ui/semantics/ClearAndSetSemanticsElement;->a:Lkotlin/jvm/functions/l;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final X1()Landroidx/compose/ui/semantics/l;
+    .locals 2
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+
+    new-instance v0, Landroidx/compose/ui/semantics/l;
+
+    invoke-direct {v0}, Landroidx/compose/ui/semantics/l;-><init>()V
+
+    const/4 v1, 0x0
+
+    iput-boolean v1, v0, Landroidx/compose/ui/semantics/l;->b:Z
+
+    const/4 v1, 0x1
+
+    iput-boolean v1, v0, Landroidx/compose/ui/semantics/l;->c:Z
+
+    iget-object v1, p0, Landroidx/compose/ui/semantics/ClearAndSetSemanticsElement;->a:Lkotlin/jvm/functions/l;
+
+    invoke-interface {v1, v0}, Lkotlin/jvm/functions/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public final b()Landroidx/compose/ui/j$c;
+    .locals 4
+
+    new-instance v0, Landroidx/compose/ui/semantics/d;
+
+    iget-object v1, p0, Landroidx/compose/ui/semantics/ClearAndSetSemanticsElement;->a:Lkotlin/jvm/functions/l;
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x1
+
+    invoke-direct {v0, v2, v3, v1}, Landroidx/compose/ui/semantics/d;-><init>(ZZLkotlin/jvm/functions/l;)V
+
+    return-object v0
+.end method
+
+.method public final c(Landroidx/compose/ui/j$c;)V
+    .locals 1
+
+    check-cast p1, Landroidx/compose/ui/semantics/d;
+
+    iget-object v0, p0, Landroidx/compose/ui/semantics/ClearAndSetSemanticsElement;->a:Lkotlin/jvm/functions/l;
+
+    iput-object v0, p1, Landroidx/compose/ui/semantics/d;->p:Lkotlin/jvm/functions/l;
+
+    return-void
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
+    .param p1    # Ljava/lang/Object;
+        .annotation build Lorg/jetbrains/annotations/b;
+        .end annotation
+    .end param
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v0
+
+    :cond_0
+    instance-of v1, p1, Landroidx/compose/ui/semantics/ClearAndSetSemanticsElement;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    :cond_1
+    check-cast p1, Landroidx/compose/ui/semantics/ClearAndSetSemanticsElement;
+
+    iget-object v1, p0, Landroidx/compose/ui/semantics/ClearAndSetSemanticsElement;->a:Lkotlin/jvm/functions/l;
+
+    iget-object p1, p1, Landroidx/compose/ui/semantics/ClearAndSetSemanticsElement;->a:Lkotlin/jvm/functions/l;
+
+    invoke-static {v1, p1}, Lkotlin/jvm/internal/r;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_2
+
+    return v2
+
+    :cond_2
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    iget-object v0, p0, Landroidx/compose/ui/semantics/ClearAndSetSemanticsElement;->a:Lkotlin/jvm/functions/l;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "ClearAndSetSemanticsElement(properties="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Landroidx/compose/ui/semantics/ClearAndSetSemanticsElement;->a:Lkotlin/jvm/functions/l;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 v1, 0x29
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

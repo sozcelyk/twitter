@@ -1,0 +1,60 @@
+.class public abstract Lcom/google/android/gms/common/api/internal/s;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation build Lcom/google/android/gms/common/annotation/KeepForSdk;
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/google/android/gms/common/api/internal/s$a;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<A:",
+        "Ljava/lang/Object;",
+        "ResultT:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final a:[Lcom/google/android/gms/common/d;
+
+.field public final b:Z
+
+.field public final c:I
+
+
+# direct methods
+.method public constructor <init>([Lcom/google/android/gms/common/d;ZI)V
+    .locals 1
+    .annotation build Lcom/google/android/gms/common/annotation/KeepForSdk;
+    .end annotation
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/gms/common/api/internal/s;->a:[Lcom/google/android/gms/common/d;
+
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_0
+
+    if-eqz p2, :cond_0
+
+    const/4 v0, 0x1
+
+    :cond_0
+    iput-boolean v0, p0, Lcom/google/android/gms/common/api/internal/s;->b:Z
+
+    iput p3, p0, Lcom/google/android/gms/common/api/internal/s;->c:I
+
+    return-void
+.end method

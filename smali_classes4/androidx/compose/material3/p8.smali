@@ -1,0 +1,23 @@
+.class public interface abstract Landroidx/compose/material3/p8;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# virtual methods
+.method public abstract a()Z
+.end method
+
+.method public abstract b()Landroidx/compose/material3/w7;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end method
+
+.method public abstract g()Ljava/lang/String;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end method
+
+.method public abstract i()Ljava/lang/String;
+    .annotation build Lorg/jetbrains/annotations/b;
+    .end annotation
+.end method

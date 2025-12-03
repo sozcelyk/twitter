@@ -1,0 +1,192 @@
+.class public final Lcom/twitter/media/fresco/o;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/facebook/imagepipeline/cache/r;
+
+
+# direct methods
+.method public static o(Ljava/lang/String;)V
+    .locals 5
+    .param p0    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+
+    invoke-static {}, Lcom/twitter/util/config/n;->b()Lcom/twitter/util/config/w;
+
+    move-result-object v0
+
+    const-string v1, "image_cache_instrumentation_enabled"
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v1, v2}, Lcom/twitter/util/config/w;->b(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const-string v0, "image_cache_instrumentation_sample_size"
+
+    sget-object v1, Lcom/twitter/util/math/j;->h:Lcom/twitter/util/math/j;
+
+    invoke-static {v0, v1}, Lcom/twitter/util/eventreporter/e;->b(Ljava/lang/String;Lcom/twitter/util/math/j;)Lcom/twitter/util/math/j;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/twitter/util/math/j;->b()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v2, 0x1
+
+    :cond_0
+    if-eqz v2, :cond_1
+
+    new-instance v0, Lcom/twitter/analytics/feature/model/m;
+
+    const-string v1, "app"
+
+    const-string v2, "image_cache"
+
+    const-string v3, "disk_cache"
+
+    const-string v4, "read"
+
+    filled-new-array {v1, v2, v3, v4, p0}, [Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0}, Lcom/twitter/analytics/feature/model/m;-><init>([Ljava/lang/String;)V
+
+    invoke-static {v0}, Lcom/twitter/util/eventreporter/g;->b(Lcom/twitter/util/eventreporter/e;)V
+
+    new-instance p0, Lcom/twitter/analytics/feature/model/m;
+
+    const-string v0, "attempt"
+
+    filled-new-array {v1, v2, v3, v4, v0}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lcom/twitter/analytics/feature/model/m;-><init>([Ljava/lang/String;)V
+
+    invoke-static {p0}, Lcom/twitter/util/eventreporter/g;->b(Lcom/twitter/util/eventreporter/e;)V
+
+    :cond_1
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()V
+    .locals 1
+
+    const-string v0, "fail"
+
+    invoke-static {v0}, Lcom/twitter/media/fresco/o;->o(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final b()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final c()V
+    .locals 1
+
+    const-string v0, "hit"
+
+    invoke-static {v0}, Lcom/twitter/media/fresco/o;->o(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final d()V
+    .locals 1
+
+    const-string v0, "hit"
+
+    invoke-static {v0}, Lcom/twitter/media/fresco/o;->o(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final e()V
+    .locals 1
+
+    const-string v0, "hit"
+
+    invoke-static {v0}, Lcom/twitter/media/fresco/o;->o(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final f()V
+    .locals 1
+
+    const-string v0, "hit"
+
+    invoke-static {v0}, Lcom/twitter/media/fresco/o;->o(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final g()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final h()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final i()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final j()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final k()V
+    .locals 1
+
+    const-string v0, "miss"
+
+    invoke-static {v0}, Lcom/twitter/media/fresco/o;->o(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final l()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final m()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final n()V
+    .locals 0
+
+    return-void
+.end method

@@ -1,0 +1,15 @@
+.class public Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigFetchThrottledException;
+.super Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigException;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const-string v0, "Fetch was throttled."
+
+    invoke-direct {p0, v0}, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigException;-><init>(Ljava/lang/String;)V
+
+    return-void
+.end method

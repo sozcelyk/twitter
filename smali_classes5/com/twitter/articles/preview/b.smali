@@ -1,0 +1,442 @@
+.class public final Lcom/twitter/articles/preview/b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/twitter/weaver/s;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/twitter/articles/preview/b$a;,
+        Lcom/twitter/articles/preview/b$b;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lcom/twitter/weaver/s<",
+        "Landroid/view/View;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final Companion:Lcom/twitter/articles/preview/b$a;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+
+# instance fields
+.field public final a:Landroid/view/View;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+.field public final b:Landroid/content/res/Resources;
+
+.field public final c:Lkotlin/s;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+.field public final d:Lkotlin/s;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+.field public final e:Lkotlin/s;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+.field public final f:Lkotlin/s;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+.field public g:Lcom/twitter/articles/preview/f;
+    .annotation build Lorg/jetbrains/annotations/b;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/twitter/articles/preview/b$a;
+
+    invoke-direct {v0}, Lcom/twitter/articles/preview/b$a;-><init>()V
+
+    sput-object v0, Lcom/twitter/articles/preview/b;->Companion:Lcom/twitter/articles/preview/b$a;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 2
+    .param p1    # Landroid/view/View;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+
+    const-string v0, "rootView"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/twitter/articles/preview/b;->a:Landroid/view/View;
+
+    invoke-virtual {p1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/twitter/articles/preview/b;->b:Landroid/content/res/Resources;
+
+    new-instance v1, Lcom/twitter/articles/preview/b$d;
+
+    invoke-direct {v1, p0}, Lcom/twitter/articles/preview/b$d;-><init>(Lcom/twitter/articles/preview/b;)V
+
+    invoke-static {v1}, Lkotlin/k;->b(Lkotlin/jvm/functions/a;)Lkotlin/s;
+
+    move-result-object v1
+
+    iput-object v1, p0, Lcom/twitter/articles/preview/b;->c:Lkotlin/s;
+
+    new-instance v1, Lcom/twitter/articles/preview/b$f;
+
+    invoke-direct {v1, p0}, Lcom/twitter/articles/preview/b$f;-><init>(Lcom/twitter/articles/preview/b;)V
+
+    invoke-static {v1}, Lkotlin/k;->b(Lkotlin/jvm/functions/a;)Lkotlin/s;
+
+    move-result-object v1
+
+    iput-object v1, p0, Lcom/twitter/articles/preview/b;->d:Lkotlin/s;
+
+    new-instance v1, Lcom/twitter/articles/preview/b$e;
+
+    invoke-direct {v1, p0}, Lcom/twitter/articles/preview/b$e;-><init>(Lcom/twitter/articles/preview/b;)V
+
+    invoke-static {v1}, Lkotlin/k;->b(Lkotlin/jvm/functions/a;)Lkotlin/s;
+
+    move-result-object v1
+
+    iput-object v1, p0, Lcom/twitter/articles/preview/b;->e:Lkotlin/s;
+
+    new-instance v1, Lcom/twitter/articles/preview/b$c;
+
+    invoke-direct {v1, p0}, Lcom/twitter/articles/preview/b$c;-><init>(Lcom/twitter/articles/preview/b;)V
+
+    invoke-static {v1}, Lkotlin/k;->b(Lkotlin/jvm/functions/a;)Lkotlin/s;
+
+    move-result-object v1
+
+    iput-object v1, p0, Lcom/twitter/articles/preview/b;->f:Lkotlin/s;
+
+    const v1, 0x7f1513ac
+
+    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {p1, v0}, Lcom/twitter/accessibility/api/d;->e(Landroid/view/View;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final b(Lcom/twitter/articles/preview/f;)V
+    .locals 9
+    .param p1    # Lcom/twitter/articles/preview/f;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+
+    iget-object v0, p0, Lcom/twitter/articles/preview/b;->g:Lcom/twitter/articles/preview/f;
+
+    invoke-static {v0, p1}, Lkotlin/jvm/internal/r;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput-object p1, p0, Lcom/twitter/articles/preview/b;->g:Lcom/twitter/articles/preview/f;
+
+    const/4 v0, 0x1
+
+    const/4 v1, 0x0
+
+    iget-object v2, p1, Lcom/twitter/articles/preview/f;->a:Ljava/lang/Long;
+
+    if-eqz v2, :cond_1
+
+    move v3, v0
+
+    goto :goto_0
+
+    :cond_1
+    move v3, v1
+
+    :goto_0
+    const/16 v4, 0x8
+
+    if-eqz v3, :cond_2
+
+    move v3, v1
+
+    goto :goto_1
+
+    :cond_2
+    move v3, v4
+
+    :goto_1
+    iget-object v5, p0, Lcom/twitter/articles/preview/b;->a:Landroid/view/View;
+
+    invoke-virtual {v5, v3}, Landroid/view/View;->setVisibility(I)V
+
+    if-nez v2, :cond_3
+
+    return-void
+
+    :cond_3
+    iget-object v2, p1, Lcom/twitter/articles/preview/f;->e:Lcom/twitter/media/request/a$a;
+
+    if-eqz v2, :cond_4
+
+    move v3, v0
+
+    goto :goto_2
+
+    :cond_4
+    move v3, v1
+
+    :goto_2
+    iget-object v5, p0, Lcom/twitter/articles/preview/b;->c:Lkotlin/s;
+
+    invoke-virtual {v5}, Lkotlin/s;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Lcom/twitter/media/ui/fresco/FrescoMediaImageView;
+
+    const-string v7, "<get-coverImageView>(...)"
+
+    invoke-static {v6, v7}, Lkotlin/jvm/internal/r;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    if-eqz v3, :cond_5
+
+    move v7, v1
+
+    goto :goto_3
+
+    :cond_5
+    move v7, v4
+
+    :goto_3
+    invoke-virtual {v6, v7}, Landroid/view/View;->setVisibility(I)V
+
+    iget-object v6, p0, Lcom/twitter/articles/preview/b;->f:Lkotlin/s;
+
+    invoke-virtual {v6}, Lkotlin/s;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Landroid/view/View;
+
+    const-string v7, "<get-articleLabel>(...)"
+
+    invoke-static {v6, v7}, Lkotlin/jvm/internal/r;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    xor-int/lit8 v7, v3, 0x1
+
+    if-eqz v7, :cond_6
+
+    move v4, v1
+
+    :cond_6
+    invoke-virtual {v6, v4}, Landroid/view/View;->setVisibility(I)V
+
+    if-eqz v3, :cond_7
+
+    invoke-virtual {v5}, Lkotlin/s;->getValue()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Lcom/twitter/media/ui/fresco/FrescoMediaImageView;
+
+    invoke-virtual {v3, v2, v0}, Lcom/twitter/media/ui/image/g;->n(Lcom/twitter/media/request/a$a;Z)Z
+
+    :cond_7
+    iget-object v0, p0, Lcom/twitter/articles/preview/b;->d:Lkotlin/s;
+
+    invoke-virtual {v0}, Lkotlin/s;->getValue()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lcom/twitter/ui/components/text/legacy/TypefacesTextView;
+
+    const/4 v3, 0x0
+
+    iget-object v4, p1, Lcom/twitter/articles/preview/f;->c:Ljava/lang/String;
+
+    if-eqz v4, :cond_8
+
+    invoke-static {v4}, Lkotlin/text/y;->i0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    goto :goto_4
+
+    :cond_8
+    move-object v5, v3
+
+    :goto_4
+    invoke-static {v2, v5}, Lcom/twitter/util/ui/h0;->a(Landroid/widget/TextView;Ljava/lang/CharSequence;)V
+
+    iget-object v2, p0, Lcom/twitter/articles/preview/b;->b:Landroid/content/res/Resources;
+
+    if-eqz v4, :cond_9
+
+    invoke-static {v4}, Lkotlin/text/y;->i0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    if-eqz v4, :cond_9
+
+    invoke-virtual {v0}, Lkotlin/s;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/twitter/ui/components/text/legacy/TypefacesTextView;
+
+    const v5, 0x7f15015b
+
+    filled-new-array {v4}, [Ljava/lang/Object;
+
+    move-result-object v4
+
+    invoke-virtual {v2, v5, v4}, Landroid/content/res/Resources;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v0, v4}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+
+    :cond_9
+    iget-object v0, p0, Lcom/twitter/articles/preview/b;->e:Lkotlin/s;
+
+    invoke-virtual {v0}, Lkotlin/s;->getValue()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Lcom/twitter/ui/components/text/legacy/TypefacesTextView;
+
+    iget-object p1, p1, Lcom/twitter/articles/preview/f;->d:Ljava/lang/String;
+
+    if-eqz p1, :cond_a
+
+    invoke-static {p1}, Lkotlin/text/y;->i0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    :cond_a
+    invoke-static {v4, v3}, Lcom/twitter/util/ui/h0;->a(Landroid/widget/TextView;Ljava/lang/CharSequence;)V
+
+    if-eqz p1, :cond_b
+
+    invoke-static {p1}, Lkotlin/text/y;->i0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_b
+
+    new-instance v3, Lkotlin/text/i;
+
+    const-string v4, "\\s+"
+
+    invoke-direct {v3, v4}, Lkotlin/text/i;-><init>(Ljava/lang/String;)V
+
+    const/16 v4, 0xb
+
+    invoke-virtual {v3, v4, p1}, Lkotlin/text/i;->h(ILjava/lang/CharSequence;)Ljava/util/List;
+
+    move-result-object p1
+
+    const/16 v3, 0xa
+
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    move-result v4
+
+    invoke-static {v3, v4}, Ljava/lang/Math;->min(II)I
+
+    move-result v3
+
+    invoke-interface {p1, v1, v3}, Ljava/util/List;->subList(II)Ljava/util/List;
+
+    move-result-object p1
+
+    move-object v3, p1
+
+    check-cast v3, Ljava/lang/Iterable;
+
+    const-string v4, " "
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x0
+
+    const/16 v8, 0x3e
+
+    invoke-static/range {v3 .. v8}, Lkotlin/collections/y;->W(Ljava/lang/Iterable;Ljava/lang/CharSequence;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/l;I)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v0}, Lkotlin/s;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/twitter/ui/components/text/legacy/TypefacesTextView;
+
+    const v1, 0x7f150158
+
+    filled-new-array {p1}, [Ljava/lang/Object;
+
+    move-result-object p1
+
+    invoke-virtual {v2, v1, p1}, Landroid/content/res/Resources;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+
+    :cond_b
+    return-void
+.end method

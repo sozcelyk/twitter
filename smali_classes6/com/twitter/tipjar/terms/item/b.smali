@@ -1,0 +1,224 @@
+.class public final Lcom/twitter/tipjar/terms/item/b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/twitter/creator/ui/info/l;
+
+
+# instance fields
+.field public final a:Lcom/twitter/creator/ui/info/g;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+.field public final b:Lcom/twitter/creator/ui/info/d;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+.field public final c:Lcom/twitter/creator/ui/info/b;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+.field public final d:Lcom/twitter/creator/ui/info/m;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+.field public final e:Lcom/twitter/creator/ui/info/f;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+.field public final f:Lcom/twitter/creator/ui/info/c;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+.field public final g:Lcom/twitter/creator/ui/info/h;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+.field public final h:Lcom/twitter/creator/ui/info/n;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lcom/twitter/creator/ui/info/g;Lcom/twitter/creator/ui/info/d;Lcom/twitter/creator/ui/info/b;Lcom/twitter/creator/ui/info/m;Lcom/twitter/creator/ui/info/f;Lcom/twitter/creator/ui/info/c;Lcom/twitter/creator/ui/info/h;Lcom/twitter/creator/ui/info/n;)V
+    .locals 1
+    .param p1    # Lcom/twitter/creator/ui/info/g;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .param p2    # Lcom/twitter/creator/ui/info/d;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .param p3    # Lcom/twitter/creator/ui/info/b;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .param p4    # Lcom/twitter/creator/ui/info/m;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .param p5    # Lcom/twitter/creator/ui/info/f;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .param p6    # Lcom/twitter/creator/ui/info/c;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .param p7    # Lcom/twitter/creator/ui/info/h;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .param p8    # Lcom/twitter/creator/ui/info/n;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+
+    const-string v0, "infoHeaderBinder"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "infoCardsBinder"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "infoBulletBinder"
+
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "infoTitleBinder"
+
+    invoke-static {p4, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "infoDescriptionBinder"
+
+    invoke-static {p5, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "infoButtonBinder"
+
+    invoke-static {p6, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "infoImageBinder"
+
+    invoke-static {p7, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "infoRichTextBinder"
+
+    invoke-static {p8, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/twitter/tipjar/terms/item/b;->a:Lcom/twitter/creator/ui/info/g;
+
+    iput-object p2, p0, Lcom/twitter/tipjar/terms/item/b;->b:Lcom/twitter/creator/ui/info/d;
+
+    iput-object p3, p0, Lcom/twitter/tipjar/terms/item/b;->c:Lcom/twitter/creator/ui/info/b;
+
+    iput-object p4, p0, Lcom/twitter/tipjar/terms/item/b;->d:Lcom/twitter/creator/ui/info/m;
+
+    iput-object p5, p0, Lcom/twitter/tipjar/terms/item/b;->e:Lcom/twitter/creator/ui/info/f;
+
+    iput-object p6, p0, Lcom/twitter/tipjar/terms/item/b;->f:Lcom/twitter/creator/ui/info/c;
+
+    iput-object p7, p0, Lcom/twitter/tipjar/terms/item/b;->g:Lcom/twitter/creator/ui/info/h;
+
+    iput-object p8, p0, Lcom/twitter/tipjar/terms/item/b;->h:Lcom/twitter/creator/ui/info/n;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final get()Lcom/twitter/ui/adapters/itembinders/m;
+    .locals 11
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+
+    new-instance v0, Lcom/twitter/ui/adapters/itembinders/m;
+
+    new-instance v1, Lkotlin/n;
+
+    const-class v2, Lcom/twitter/creator/ui/info/i$f;
+
+    iget-object v3, p0, Lcom/twitter/tipjar/terms/item/b;->a:Lcom/twitter/creator/ui/info/g;
+
+    invoke-direct {v1, v2, v3}, Lkotlin/n;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    new-instance v2, Lkotlin/n;
+
+    const-class v3, Lcom/twitter/creator/ui/info/i$c;
+
+    iget-object v4, p0, Lcom/twitter/tipjar/terms/item/b;->b:Lcom/twitter/creator/ui/info/d;
+
+    invoke-direct {v2, v3, v4}, Lkotlin/n;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    new-instance v3, Lkotlin/n;
+
+    const-class v4, Lcom/twitter/creator/ui/info/i$a;
+
+    iget-object v5, p0, Lcom/twitter/tipjar/terms/item/b;->c:Lcom/twitter/creator/ui/info/b;
+
+    invoke-direct {v3, v4, v5}, Lkotlin/n;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    new-instance v4, Lkotlin/n;
+
+    const-class v5, Lcom/twitter/creator/ui/info/i$i;
+
+    iget-object v6, p0, Lcom/twitter/tipjar/terms/item/b;->d:Lcom/twitter/creator/ui/info/m;
+
+    invoke-direct {v4, v5, v6}, Lkotlin/n;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    new-instance v5, Lkotlin/n;
+
+    const-class v6, Lcom/twitter/creator/ui/info/i$e;
+
+    iget-object v7, p0, Lcom/twitter/tipjar/terms/item/b;->e:Lcom/twitter/creator/ui/info/f;
+
+    invoke-direct {v5, v6, v7}, Lkotlin/n;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    new-instance v6, Lkotlin/n;
+
+    const-class v7, Lcom/twitter/creator/ui/info/i$b;
+
+    iget-object v8, p0, Lcom/twitter/tipjar/terms/item/b;->f:Lcom/twitter/creator/ui/info/c;
+
+    invoke-direct {v6, v7, v8}, Lkotlin/n;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    new-instance v7, Lkotlin/n;
+
+    const-class v8, Lcom/twitter/creator/ui/info/i$g;
+
+    iget-object v9, p0, Lcom/twitter/tipjar/terms/item/b;->g:Lcom/twitter/creator/ui/info/h;
+
+    invoke-direct {v7, v8, v9}, Lkotlin/n;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    new-instance v8, Lkotlin/n;
+
+    const-class v9, Lcom/twitter/creator/ui/info/i$h;
+
+    iget-object v10, p0, Lcom/twitter/tipjar/terms/item/b;->h:Lcom/twitter/creator/ui/info/n;
+
+    invoke-direct {v8, v9, v10}, Lkotlin/n;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    filled-new-array/range {v1 .. v8}, [Lkotlin/n;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lkotlin/collections/k0;->u([Lkotlin/n;)Ljava/util/Map;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Lcom/twitter/ui/adapters/itembinders/m;-><init>(Ljava/util/Map;)V
+
+    return-object v0
+.end method

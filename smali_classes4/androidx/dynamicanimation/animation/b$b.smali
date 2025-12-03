@@ -1,0 +1,50 @@
+.class public final Landroidx/dynamicanimation/animation/b$b;
+.super Landroidx/dynamicanimation/animation/b$j;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/dynamicanimation/animation/b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = null
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const-string v0, "scaleX"
+
+    invoke-direct {p0, v0}, Landroidx/dynamicanimation/animation/b$j;-><init>(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/Object;)F
+    .locals 0
+
+    check-cast p1, Landroid/view/View;
+
+    invoke-virtual {p1}, Landroid/view/View;->getScaleX()F
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final b(FLjava/lang/Object;)V
+    .locals 0
+
+    check-cast p2, Landroid/view/View;
+
+    invoke-virtual {p2, p1}, Landroid/view/View;->setScaleX(F)V
+
+    return-void
+.end method

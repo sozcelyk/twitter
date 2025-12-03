@@ -1,0 +1,77 @@
+.class public final Landroidx/compose/animation/core/v2$r;
+.super Lkotlin/jvm/internal/t;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/compose/animation/core/v2;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/t;",
+        "Lkotlin/jvm/functions/l<",
+        "Landroidx/compose/animation/core/n;",
+        "Landroidx/compose/ui/geometry/l;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final f:Landroidx/compose/animation/core/v2$r;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Landroidx/compose/animation/core/v2$r;
+
+    invoke-direct {v0}, Landroidx/compose/animation/core/v2$r;-><init>()V
+
+    sput-object v0, Landroidx/compose/animation/core/v2$r;->f:Landroidx/compose/animation/core/v2$r;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    invoke-direct {p0, v0}, Lkotlin/jvm/internal/t;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    check-cast p1, Landroidx/compose/animation/core/n;
+
+    iget v0, p1, Landroidx/compose/animation/core/n;->a:F
+
+    iget p1, p1, Landroidx/compose/animation/core/n;->b:F
+
+    invoke-static {v0, p1}, Landroidx/compose/ui/geometry/m;->a(FF)J
+
+    move-result-wide v0
+
+    new-instance p1, Landroidx/compose/ui/geometry/l;
+
+    invoke-direct {p1, v0, v1}, Landroidx/compose/ui/geometry/l;-><init>(J)V
+
+    return-object p1
+.end method

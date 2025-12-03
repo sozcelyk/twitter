@@ -1,0 +1,61 @@
+.class public final Lcom/twitter/ui/adapters/itembinders/f;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public static final a(Lcom/twitter/util/rx/r;)Lio/reactivex/r;
+    .locals 1
+    .param p0    # Lcom/twitter/util/rx/r;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+
+    const-string v0, "<this>"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-class v0, Lcom/twitter/ui/adapters/itembinders/e$a;
+
+    iget-object p0, p0, Lcom/twitter/util/rx/r;->a:Lio/reactivex/subjects/i;
+
+    invoke-virtual {p0, v0}, Lio/reactivex/r;->ofType(Ljava/lang/Class;)Lio/reactivex/r;
+
+    move-result-object p0
+
+    const-string v0, "ofType(...)"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/r;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-object p0
+.end method
+
+.method public static final b(Lcom/twitter/util/rx/r;)Lio/reactivex/r;
+    .locals 1
+    .param p0    # Lcom/twitter/util/rx/r;
+        .annotation build Lorg/jetbrains/annotations/a;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+
+    const-string v0, "<this>"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-class v0, Lcom/twitter/ui/adapters/itembinders/e$b;
+
+    iget-object p0, p0, Lcom/twitter/util/rx/r;->a:Lio/reactivex/subjects/i;
+
+    invoke-virtual {p0, v0}, Lio/reactivex/r;->ofType(Ljava/lang/Class;)Lio/reactivex/r;
+
+    move-result-object p0
+
+    const-string v0, "ofType(...)"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/r;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-object p0
+.end method

@@ -1,0 +1,162 @@
+.class public final synthetic Landroidx/camera/camera2/internal/j0$b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/camera/camera2/internal/j0;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1009
+    name = null
+.end annotation
+
+
+# static fields
+.field public static final synthetic a:[I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 3
+
+    invoke-static {}, Landroidx/camera/camera2/internal/j0$e;->values()[Landroidx/camera/camera2/internal/j0$e;
+
+    move-result-object v0
+
+    array-length v0, v0
+
+    new-array v0, v0, [I
+
+    sput-object v0, Landroidx/camera/camera2/internal/j0$b;->a:[I
+
+    :try_start_0
+    sget-object v1, Landroidx/camera/camera2/internal/j0$e;->INITIALIZED:Landroidx/camera/camera2/internal/j0$e;
+
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    aput v2, v0, v1
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :try_start_1
+    sget-object v0, Landroidx/camera/camera2/internal/j0$b;->a:[I
+
+    sget-object v1, Landroidx/camera/camera2/internal/j0$e;->PENDING_OPEN:Landroidx/camera/camera2/internal/j0$e;
+
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    const/4 v2, 0x2
+
+    aput v2, v0, v1
+    :try_end_1
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+
+    :catch_1
+    :try_start_2
+    sget-object v0, Landroidx/camera/camera2/internal/j0$b;->a:[I
+
+    sget-object v1, Landroidx/camera/camera2/internal/j0$e;->CLOSING:Landroidx/camera/camera2/internal/j0$e;
+
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    const/4 v2, 0x3
+
+    aput v2, v0, v1
+    :try_end_2
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+
+    :catch_2
+    :try_start_3
+    sget-object v0, Landroidx/camera/camera2/internal/j0$b;->a:[I
+
+    sget-object v1, Landroidx/camera/camera2/internal/j0$e;->OPENED:Landroidx/camera/camera2/internal/j0$e;
+
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    const/4 v2, 0x4
+
+    aput v2, v0, v1
+    :try_end_3
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
+
+    :catch_3
+    :try_start_4
+    sget-object v0, Landroidx/camera/camera2/internal/j0$b;->a:[I
+
+    sget-object v1, Landroidx/camera/camera2/internal/j0$e;->OPENING:Landroidx/camera/camera2/internal/j0$e;
+
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    const/4 v2, 0x5
+
+    aput v2, v0, v1
+    :try_end_4
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
+
+    :catch_4
+    :try_start_5
+    sget-object v0, Landroidx/camera/camera2/internal/j0$b;->a:[I
+
+    sget-object v1, Landroidx/camera/camera2/internal/j0$e;->REOPENING:Landroidx/camera/camera2/internal/j0$e;
+
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    const/4 v2, 0x6
+
+    aput v2, v0, v1
+    :try_end_5
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
+
+    :catch_5
+    :try_start_6
+    sget-object v0, Landroidx/camera/camera2/internal/j0$b;->a:[I
+
+    sget-object v1, Landroidx/camera/camera2/internal/j0$e;->RELEASING:Landroidx/camera/camera2/internal/j0$e;
+
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    const/4 v2, 0x7
+
+    aput v2, v0, v1
+    :try_end_6
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_6 .. :try_end_6} :catch_6
+
+    :catch_6
+    :try_start_7
+    sget-object v0, Landroidx/camera/camera2/internal/j0$b;->a:[I
+
+    sget-object v1, Landroidx/camera/camera2/internal/j0$e;->RELEASED:Landroidx/camera/camera2/internal/j0$e;
+
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    const/16 v2, 0x8
+
+    aput v2, v0, v1
+    :try_end_7
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_7 .. :try_end_7} :catch_7
+
+    :catch_7
+    return-void
+.end method

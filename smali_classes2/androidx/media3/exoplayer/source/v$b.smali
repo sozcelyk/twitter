@@ -1,0 +1,290 @@
+.class public final Landroidx/media3/exoplayer/source/v$b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/media3/exoplayer/source/v;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "b"
+.end annotation
+
+
+# instance fields
+.field public final a:Ljava/lang/Object;
+
+.field public final b:I
+
+.field public final c:I
+
+.field public final d:J
+
+.field public final e:I
+
+
+# direct methods
+.method public constructor <init>(IIIJLjava/lang/Object;)V
+    .locals 0
+
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    iput-object p6, p0, Landroidx/media3/exoplayer/source/v$b;->a:Ljava/lang/Object;
+
+    .line 7
+    iput p1, p0, Landroidx/media3/exoplayer/source/v$b;->b:I
+
+    .line 8
+    iput p2, p0, Landroidx/media3/exoplayer/source/v$b;->c:I
+
+    .line 9
+    iput-wide p4, p0, Landroidx/media3/exoplayer/source/v$b;->d:J
+
+    .line 10
+    iput p3, p0, Landroidx/media3/exoplayer/source/v$b;->e:I
+
+    return-void
+.end method
+
+.method public constructor <init>(JLjava/lang/Object;)V
+    .locals 7
+
+    const/4 v1, -0x1
+
+    const/4 v2, -0x1
+
+    const/4 v3, -0x1
+
+    move-object v0, p0
+
+    move-wide v4, p1
+
+    move-object v6, p3
+
+    .line 2
+    invoke-direct/range {v0 .. v6}, Landroidx/media3/exoplayer/source/v$b;-><init>(IIIJLjava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/Object;)V
+    .locals 2
+
+    const-wide/16 v0, -0x1
+
+    .line 1
+    invoke-direct {p0, v0, v1, p1}, Landroidx/media3/exoplayer/source/v$b;-><init>(JLjava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/Object;IIJ)V
+    .locals 7
+
+    const/4 v3, -0x1
+
+    move-object v0, p0
+
+    move v1, p2
+
+    move v2, p3
+
+    move-wide v4, p4
+
+    move-object v6, p1
+
+    .line 4
+    invoke-direct/range {v0 .. v6}, Landroidx/media3/exoplayer/source/v$b;-><init>(IIIJLjava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/Object;IJ)V
+    .locals 7
+
+    const/4 v1, -0x1
+
+    const/4 v2, -0x1
+
+    move-object v0, p0
+
+    move v3, p2
+
+    move-wide v4, p3
+
+    move-object v6, p1
+
+    .line 3
+    invoke-direct/range {v0 .. v6}, Landroidx/media3/exoplayer/source/v$b;-><init>(IIIJLjava/lang/Object;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/Object;)Landroidx/media3/exoplayer/source/v$b;
+    .locals 8
+
+    iget-object v0, p0, Landroidx/media3/exoplayer/source/v$b;->a:Ljava/lang/Object;
+
+    invoke-virtual {v0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    move-object v0, p0
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v0, Landroidx/media3/exoplayer/source/v$b;
+
+    iget v2, p0, Landroidx/media3/exoplayer/source/v$b;->b:I
+
+    iget v3, p0, Landroidx/media3/exoplayer/source/v$b;->c:I
+
+    iget-wide v5, p0, Landroidx/media3/exoplayer/source/v$b;->d:J
+
+    iget v4, p0, Landroidx/media3/exoplayer/source/v$b;->e:I
+
+    move-object v1, v0
+
+    move-object v7, p1
+
+    invoke-direct/range {v1 .. v7}, Landroidx/media3/exoplayer/source/v$b;-><init>(IIIJLjava/lang/Object;)V
+
+    :goto_0
+    return-object v0
+.end method
+
+.method public final b()Z
+    .locals 2
+
+    iget v0, p0, Landroidx/media3/exoplayer/source/v$b;->b:I
+
+    const/4 v1, -0x1
+
+    if-eq v0, v1, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    return v0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 7
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v0
+
+    :cond_0
+    instance-of v1, p1, Landroidx/media3/exoplayer/source/v$b;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    :cond_1
+    check-cast p1, Landroidx/media3/exoplayer/source/v$b;
+
+    iget-object v1, p1, Landroidx/media3/exoplayer/source/v$b;->a:Ljava/lang/Object;
+
+    iget-object v3, p0, Landroidx/media3/exoplayer/source/v$b;->a:Ljava/lang/Object;
+
+    invoke-virtual {v3, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    iget v1, p0, Landroidx/media3/exoplayer/source/v$b;->b:I
+
+    iget v3, p1, Landroidx/media3/exoplayer/source/v$b;->b:I
+
+    if-ne v1, v3, :cond_2
+
+    iget v1, p0, Landroidx/media3/exoplayer/source/v$b;->c:I
+
+    iget v3, p1, Landroidx/media3/exoplayer/source/v$b;->c:I
+
+    if-ne v1, v3, :cond_2
+
+    iget-wide v3, p0, Landroidx/media3/exoplayer/source/v$b;->d:J
+
+    iget-wide v5, p1, Landroidx/media3/exoplayer/source/v$b;->d:J
+
+    cmp-long v1, v3, v5
+
+    if-nez v1, :cond_2
+
+    iget v1, p0, Landroidx/media3/exoplayer/source/v$b;->e:I
+
+    iget p1, p1, Landroidx/media3/exoplayer/source/v$b;->e:I
+
+    if-ne v1, p1, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    move v0, v2
+
+    :goto_0
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    iget-object v0, p0, Landroidx/media3/exoplayer/source/v$b;->a:Ljava/lang/Object;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    add-int/lit16 v0, v0, 0x20f
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget v1, p0, Landroidx/media3/exoplayer/source/v$b;->b:I
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget v1, p0, Landroidx/media3/exoplayer/source/v$b;->c:I
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-wide v1, p0, Landroidx/media3/exoplayer/source/v$b;->d:J
+
+    long-to-int v1, v1
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget v1, p0, Landroidx/media3/exoplayer/source/v$b;->e:I
+
+    add-int/2addr v0, v1
+
+    return v0
+.end method

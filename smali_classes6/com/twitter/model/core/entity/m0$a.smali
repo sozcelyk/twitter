@@ -1,0 +1,121 @@
+.class public final Lcom/twitter/model/core/entity/m0$a;
+.super Lcom/twitter/util/object/o;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/twitter/model/core/entity/m0;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "a"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/twitter/util/object/o<",
+        "Lcom/twitter/model/core/entity/m0;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final synthetic c:[Lkotlin/reflect/l;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "[",
+            "Lkotlin/reflect/l<",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field public final a:Lkotlin/properties/a;
+    .annotation build Lorg/jetbrains/annotations/a;
+    .end annotation
+.end field
+
+.field public b:Lcom/twitter/model/core/entity/l0;
+    .annotation build Lorg/jetbrains/annotations/b;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 5
+
+    const/4 v0, 0x1
+
+    new-array v0, v0, [Lkotlin/reflect/l;
+
+    const-string v1, "isEligible"
+
+    const-string v2, "isEligible()Z"
+
+    const/4 v3, 0x0
+
+    const-class v4, Lcom/twitter/model/core/entity/m0$a;
+
+    invoke-static {v3, v4, v1, v2}, Landroidx/camera/camera2/internal/h3;->i(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;)Lkotlin/reflect/j;
+
+    move-result-object v1
+
+    aput-object v1, v0, v3
+
+    sput-object v0, Lcom/twitter/model/core/entity/m0$a;->c:[Lkotlin/reflect/l;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Lcom/twitter/util/object/o;-><init>()V
+
+    new-instance v0, Lkotlin/properties/a;
+
+    invoke-direct {v0}, Lkotlin/properties/a;-><init>()V
+
+    iput-object v0, p0, Lcom/twitter/model/core/entity/m0$a;->a:Lkotlin/properties/a;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final k()Ljava/lang/Object;
+    .locals 3
+
+    new-instance v0, Lcom/twitter/model/core/entity/m0;
+
+    sget-object v1, Lcom/twitter/model/core/entity/m0$a;->c:[Lkotlin/reflect/l;
+
+    const/4 v2, 0x0
+
+    aget-object v1, v1, v2
+
+    iget-object v2, p0, Lcom/twitter/model/core/entity/m0$a;->a:Lkotlin/properties/a;
+
+    invoke-virtual {v2, p0, v1}, Lkotlin/properties/a;->b(Ljava/lang/Object;Lkotlin/reflect/l;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/Boolean;
+
+    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v1
+
+    iget-object v2, p0, Lcom/twitter/model/core/entity/m0$a;->b:Lcom/twitter/model/core/entity/l0;
+
+    invoke-direct {v0, v1, v2}, Lcom/twitter/model/core/entity/m0;-><init>(ZLcom/twitter/model/core/entity/l0;)V
+
+    return-object v0
+.end method

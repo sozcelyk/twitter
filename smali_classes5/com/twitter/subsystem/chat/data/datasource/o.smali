@@ -1,0 +1,80 @@
+.class public final Lcom/twitter/subsystem/chat/data/datasource/o;
+.super Lcom/twitter/repository/common/network/datasource/a;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/twitter/repository/common/network/datasource/a<",
+        "Lcom/twitter/util/rx/u;",
+        "Lcom/twitter/model/dm/j0;",
+        "Lcom/twitter/subsystem/chat/data/network/s;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, Lcom/twitter/repository/common/network/datasource/a;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final h(Ljava/lang/Object;)Lcom/twitter/async/http/a;
+    .locals 1
+
+    check-cast p1, Lcom/twitter/util/rx/u;
+
+    const-string v0, "args"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance p1, Lcom/twitter/subsystem/chat/data/network/s;
+
+    const/4 v0, 0x0
+
+    invoke-direct {p1, v0}, Lcom/twitter/subsystem/chat/data/network/s;-><init>(I)V
+
+    return-object p1
+.end method
+
+.method public final i(Lcom/twitter/async/http/a;)Ljava/lang/Object;
+    .locals 1
+
+    check-cast p1, Lcom/twitter/subsystem/chat/data/network/s;
+
+    const-string v0, "request"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/r;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Lcom/twitter/async/http/a;->T()Lcom/twitter/async/http/i;
+
+    move-result-object v0
+
+    iget-object v0, v0, Lcom/twitter/async/http/i;->g:Ljava/lang/Object;
+
+    check-cast v0, Lcom/twitter/model/dm/j0;
+
+    if-eqz v0, :cond_0
+
+    return-object v0
+
+    :cond_0
+    sget-object v0, Lcom/twitter/async/http/HttpRequestResultException;->Companion:Lcom/twitter/async/http/HttpRequestResultException$a;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {p1}, Lcom/twitter/async/http/HttpRequestResultException$a;->a(Lcom/twitter/async/http/a;)Lcom/twitter/async/http/HttpRequestResultException;
+
+    move-result-object p1
+
+    throw p1
+.end method
